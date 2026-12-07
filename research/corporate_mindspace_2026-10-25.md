@@ -4,7 +4,7 @@
 **Date:** 2026-10-25 (America/Los_Angeles)  
 **Scope:** How corporations, consultancies, and UX/product teams use MINDSPACE by name or equivalent behavioural levers; naming euphemisms; ethics/regulation; lever-mapped examples.  
 **Stance for this bot:** detection and naming. Past covert uses in Jason's repos are past learning experiments only.  
-**Method:** Web search + page fetch of primary/high-quality secondary sources. First–eighth passes 2025-10-25; ninth–twentieth passes 2026-11-04; twenty-first–fortieth passes 2026-11-21. Research only; GitHub holds passes 1–40 (sources #1–#337).
+**Method:** Web search + page fetch of primary/high-quality secondary sources. First–eighth passes 2025-10-25; ninth–twentieth passes 2026-11-04; twenty-first–fortieth passes 2026-11-21; forty-first–fifty-eighth passes 2026-12-06. Research only; GitHub holds passes 1–58 (sources #1–#395).
 
 ---
 
@@ -280,6 +280,114 @@
 - **EU hand-luggage fees go to the CJEU:** C-547/26 *Ministerio Fiscal v Vueling, Volotea, Ryanair* (lodged 25 May 2026; Reg 1008/2008 Art 22(1) × Dir 93/13) [336]. This follows Spain's ~€179M fines (2024; secondary search: Ryanair and Norwegian fines suspended Jun 2025).
 - **ACCC:** the latest travel drip penalty found is still Webjet, **A$9M (28 Jul 2025)**, where fees were 36% of revenue [337]. No 2026 travel penalty was found. Canada: no 2026 airline drip action found.
 - **Synthesis (passes 36–40):** see "Passes 36–40 synthesis" at the end of the fortieth-pass section.
+
+### Forty-first-pass conclusion delta (2026-12-06 ~18:58 America/Los_Angeles)
+
+- **FTC v. Uber fact-discovery cutoff is now verified as 16 Dec 2026.** Magistrate Judge Hixson's 30 Oct discovery order (ECF 307) and the parties' 9 Nov joint case-management statement (ECF 313) both say fact discovery closes that day [338][339]. The 11 Dec 2026 discovery status report (ECF 323) is **not yet due** as of 6 Dec. Trial remains as previously logged (Oct 2027) unless later changed.
+- **DSA Meta (Oct 2025 notice-and-action / dark-pattern strand) is closed by commitments, 30 Nov 2026 (IP/26/2616).** Reporting illegal content goes from **11–20 clicks to two**. Meta will also drop "emotionally manipulative language", such as prompts to consult a lawyer before reporting. Binding under Arts 16(1), 25(1) and 20(3); four months to implement. The same proceedings' scam-ads, disinformation and political-visibility strands continue [340]. **Lever:** sludge on reporting (Defaults / Salience), plus Affect in the lawyer prompt.
+- **A new Meta preliminary finding (IP/26/2670, 3 Dec 2026)** targets scam advertisements, not interface dark patterns: millions of deceptive ads, "billions of impressions", weak risk assessment and reporting tools. Still preliminary; a non-compliance decision could reach 6% of worldwide turnover [341]. TikTok/Meta addictive-design and TikTok rabbit-hole findings remain preliminary.
+- **Platform Work Directive: the 2 Dec 2026 deadline passed.** The Commission marks the date and does not list which Member States notified measures [342]. ETUC's Observatory, a **secondary** union source, says only Slovakia, Italy, Estonia and Lithuania met it [343].
+- **Ryanair v CMA:** the rolled-up hearing was listed 24–26 Nov 2026 with *HTY v CMA*. The only published judgment found is **[2026] EWHC 3075 (Admin) (24 Nov)**, which discharges anonymity in *HTY* and is not a merits ruling on the notices [344]. The CMA Ryanair case page is still last updated 30 Sep 2026. **Merits judgment: not found.**
+- **Character.AI auction (company blog, 2 Dec 2026):** Smirks and Pangs Acquisition LLC is the winning bidder for the consumer platform (brand, apps, models) at "over $32 million in cash and other valuable consideration"; Disney Worldwide Services takes a non-exclusive IP licence and certain claims for $20 million. The company says no under-18 accounts or their data transfer. Court approval hearing **7–8 Dec 2026**; expected close around 31 Dec. Not yet approved [345].
+- **Unchanged:** CMA Microsoft still open, with an update due by end-2026 [346]. DFA 2026/0356(COD) is still "Preparatory phase in Parliament", referral "Pending final decision", no rapporteur [347]. ACCC Microsoft judgment, AGCM PS13129 decision text, CJEU C-547/26 procedural step, and EP Omnibus position: **not found**.
+
+### Forty-second-pass conclusion delta (2026-12-06 ~18:59 America/Los_Angeles)
+
+- **Mercado Pago: still no named behavioural-economics unit.** Sebastián Senlle, academic coordinator of UdeSA's Behavioral Business programme, "Lidera el Área de Consumer Credits de Mercado Pago" [349]. That confirms a Credits unit, not a BE team. A Mercado Pago México blog (21 Jul 2026) explains consumer biases and then pitches the wallet's automation and real-time balance tools [350]. **Nubank unit size and a Mercado Pago BE unit remain not found.**
+- **Charity-donation default enforcement: still not found.** The CMA's 18 Nov 2025 guidance already logged at [316] still appears to be the last official word.
+- **Carranza docket number:** the complaint PDF itself has a blank case number [already logged]. A docket aggregator (Plainsite, **secondary**) lists *Edwin Carranza v. Uber*, S.F. Superior **CGC-26-638829**, 8 Jul 2026, and *Thomas Colopy et al. v. Uber* as **CGC-26-638686**, 1 Jul 2026 (Colopy was later removed to federal court as 3:26-cv-12425 [307]). **Not verified on the court's own site.**
+- **CMA drip pricing, 18 Nov 2026 (missed in pass 40):** investigations opened into **Bannatyne Health Club** (joining fees and facility charges added later), **Caledonian Travel** (single-person supplements and city taxes) and **Secret Escapes** (ATOL fees, local taxes, resort fees, component flight prices). The CMA says it has opened cases against 23 businesses under the DMCCA, with £2.3M refunds and more than £12M in fines so far. No findings yet [351].
+- **ACCC Black Friday:** the 10 Nov 2026 warning launched a third sweep, now covering websites, email and social media, aimed at fake "storewide" claims, countdown timers that don't stop, false scarcity and strikethrough reference prices [352]. Earlier 2026 outcomes from prior sweeps: **digiDirect paid $99,000** (21 Sep) and admitted misleading strikethrough "price slashed" claims, plus a court-enforceable undertaking [353]. James Lane (paid 18 Sep) and Vuly Play (paid 17 Sep) paid infringement notices under ACL s 29(1)(i); the amounts are not stated on the register pages fetched [354][355]. **A post-sweep results release after the 2026 sale period was not found.**
+- **Agentic checkout / dark patterns:** a CMA paper updated 30 Oct 2026, *Agentic AI and consumers*, says hyper-personalisation "may heighten the risk of manipulative design practices (harmful choice architecture or 'dark patterns')", especially where agents optimise for engagement or conversion, and that more persistent personalisation could make steering "less visible" and let dark patterns be "deployed at scale" [356]. The same-day DRCF joint statement (CMA, FCA, ICO, Ofcom) says existing frameworks apply; the PDF itself was blocked by a Cloudflare challenge, so its detailed text is **not used** [357]. No enforcement action against an AI-agent checkout was found.
+
+### Forty-third-pass conclusion delta (2026-12-06 ~19:00 America/Los_Angeles)
+
+- **Poland's UOKiK fined The Juice Plus+ Company Europe 1.8 million zł (decision RLU-6/2026, 3 Dec 2026)** and named the interface a dark pattern [359]. Regular deliveries were the **default**; the four-month auto-renewal sat in fine print at the bottom of the page and was missing from later checkout steps and the confirmation. Instalment payment (four payments, **11.75 zł extra each, 47 zł in total**) was **pre-selected**, and the headline price was a single instalment rather than the full cost. Changing the payment method took extra steps. Four of the five practices have already stopped; the remaining one (durable-medium contract confirmation) is ordered to stop. The decision is **not final**. **Levers:** Defaults (subscription and instalments pre-selected) plus Salience (drip / partitioned price).
+- **India has written the 2023 Dark Patterns Guidelines into binding e-commerce rules.** The Consumer Protection (E-Commerce) (Amendment) Rules, 2026, Gazette CG-DL-E-10092026-276125 (9 Sep 2026), require every e-commerce entity to comply with those Guidelines, run a **yearly self-audit**, and "prominently" display a compliance certificate [360][361]. Other design rules: no misleading manipulation of search results; sponsored listings must be clearly marked; a announced price cut must show the "prior price", defined as the **lowest price in the 30 days** before the announcement. PIB says the Rules **enter into force on 1 Jan 2027** [361].
+- **FTC negative-option rule:** still at the 13 Mar 2026 ANPRM. No NPRM found.
+- **CPC gaming follow-up outcomes: still not found.**
+
+### Forty-fourth-pass conclusion delta (2026-12-06 ~19:03 America/Los_Angeles)
+
+- **The UK subscription-contracts SI has now been approved by both Houses.** Parliament's procedure record shows the Commons approved the draft on **24 Nov 2026** and the Lords on **30 Nov 2026**, after which the instrument "can be made (signed into law)" [362]. It still comes into force on **1 Jan 2027**. A made SI number on legislation.gov.uk was **not found** as of 6 Dec (the page still presented the text as a draft) [159].
+- **FTC and states sued Toast, Inc. on 29 Oct 2026** (N.D. Cal.) over restaurant point-of-sale subscriptions: a "$0" hardware/software pitch, a $0.99 fee alleged to be inadequately disclosed, no simple cancel, written notice and sales pitches, and in one alleged case a **$5,318.87** charge after cancellation. Toast Capital loans are said to accelerate if the merchant cancels or switches. Colorado's AG also pleads ROSCA and Colorado's auto-renewal statute [363][364]. The complaint PDF itself could not be retrieved this pass (empty download / 500). **Lever:** cancel sludge (Defaults / Commitments) plus Salience (drip / hidden ETF). This is a **B2B** subscription case using the same consumer-law tools.
+- **CMA open letter on delivery fees, 2 Nov 2026 (holiday-season, not logged earlier):** if delivery is mandatory, the **minimum mandatory delivery charge must sit in the total price at every stage** — ads, product pages, baskets and checkout. Optional fees must not be hidden behind links, drop-downs or expandable sections. The letter says the CMA has already enforced drip-pricing rules against **4 businesses**, with fines totalling more than **£5.1 million** and refunds of more than **£1.35 million** [365]. **Lever:** Salience (drip).
+
+### Forty-fifth-pass conclusion delta (2026-12-06 ~19:04 America/Los_Angeles)
+
+- **Japan is preparing a dark-pattern rule.** The Consumer Affairs Agency study group's interim report (10 Sep 2026) uses the OECD definition, flags "お試し" (trial) offers that are actually subscriptions, and says online dark patterns are cheap to run at scale [366]. It recommends a **somewhat comprehensive** rule (because patterns change too fast to list exhaustively) plus lower-level **blacklists and lawful examples** so legitimate UI is not chilled. Suggested targets include: core terms (price, including penalties, quantity, term) that an ordinary consumer cannot easily grasp; **false** reviews, stock or flash-sale claims; and repeated or intimidating prompts. On exit, **unjustified delay** or a cancel flow that is unreasonably more complex than sign-up should be made unlawful [366]. The Consumer Committee took the report on 10 Nov 2026 [367]. A mid-March 2027 bill date appeared only in a paywalled secondary and is **not treated as a finding**.
+- **Korea's KFTC published a consolidated interface guideline on 6 Oct 2026** (missed in the November passes). It covers all **13** dark-pattern types under the E-Commerce Act, with concepts, duties, and examples [368]. On cancel obstruction, it recommends putting the cancel or withdrawal button on the first screen after login, or one click away on "My Page" — not under "edit personal information" or "security settings". The five Art. 21-2 bans (drip pricing, preselection, false hierarchy, cancel obstruction, repeated interference) plus consent for price rises and free-to-paid conversions are restated. This is guidance, not a new statute.
+- **Brazil ANPD's penalty-scale consultation (15 Oct–30 Nov 2026)** is about the Digital Children's Statute and related powers. The official news text does **not** name dark patterns; secondary reports that it does were not verified against the draft [not used].
+
+### Forty-sixth-pass conclusion delta (2026-12-06 ~19:05 America/Los_Angeles)
+
+- **The Character.AI sale hearing has been moved.** At the court's direction, a 4 Dec notice (Doc 322) moved it from **7–8 Dec to 14–15 Dec 2026, 6:30 a.m. PT** (9:30 a.m. ET), with a pre-trial status conference on **10 Dec, 7:00 a.m. PT** [369]. The day before, the coalition of states and the consumer privacy ombudsman (Lucy Thomson) had asked for a one-week continuance (Doc 298), saying discovery was incomplete and that they did not want "sexualized or self-harm chats with minors sold, either directly or indirectly through models trained on them" — that is the movants' contention, not a court finding [370]. The debtor objected the same day (Doc 313) [371]. The sale is still **not approved**.
+- **Quebec's privacy commission (CAI) has asked the legislature to ban "interfaces truquées" outright (23 Nov 2026).** It cites a 2024 international study, in which the CAI took part, that found at least one such interface on **97%** of the apps and sites reviewed, and says current law has "zones d'ombre" [372]. This is a recommendation, not a statute or a sanction.
+
+### Forty-seventh-pass conclusion delta (2026-12-06 ~19:07 America/Los_Angeles)
+
+- **The Juice Plus+ decision text is now in hand (RLU-6/2026, Lublin, 30 Nov 2026; public version).** The respondent is **The Juice PLUS+ Company Europe GmbH, Basel**. The 1.8 million zł breaks down as **500k + 500k + 200k + 200k + 400k zł**. Practices 1–2 (pre-selected instalments; unclear 4-month auto-renewal) were found to have stopped on **2 Sep 2024**; the withdrawal-information practice on 29 Apr 2025; the 14-day complaints-period practice on 31 Dec 2022. The shop architecture before a 3 Sep 2024 redesign "nosiła cechy dark patterns (zwodniczych interfejsów)" and cited the DSA definition [373]. The decision remains **not final**.
+- **Federal Court (Australia), 4 Dec 2026, two reference-price / urgency cases:**
+  - **Woolworths:** all **12 sample products** in the 'Prices Dropped' case were misleading. The ACCC had alleged a temporary ≥15% price rise, then a "Prices Dropped" price at or above the earlier regular price, across 266 products (Sep 2021–May 2023). **Penalty still to be set.** A similar Coles 'Down Down' finding (14 May 2026, 13 of 14 promotions) is also awaiting penalty [374].
+  - **Ausnew Home Care Service:** **$800,000**, admitted. Strikethrough "savings" were "illusory" because products were rarely sold at the higher price; countdown timers and "limited time only" / "last chance" claims were false given how often the sales ran; plus false "NDIS approved" claims and a misleading refund policy [375].
+- **Canada, Competition Bureau (18 Nov 2026):** a Federal Court order requires **Old Navy and Gap** to produce records in an investigation of whether regular prices are genuine, and of urgency cues (limited-time offers, countdown timers), "Selling Fast" / "Only a Few Left", popularity counts, and "Price Drop" / "Best Deal in 30 days" claims. **No finding of wrongdoing** [376].
+- **Still not found this pass:** a made UK subscription SI number (legislation.gov.uk still shows a draft); Carranza on the SF Superior Court site (the case-query tool is behind a captcha); the FTC Toast complaint PDF (curl still empty); a Ryanair v CMA merits judgment; the AGCM PS13129 decision text; an official ACCC results release for the 2026 Black Friday sweep (press interviews with the Chair are not a substitute).
+
+### Forty-eighth-pass conclusion delta (2026-12-06 ~19:08 America/Los_Angeles)
+
+- **Ofcom, 8 Jul 2026: Virgin Media fined £28 million** for making cancellation unreasonably hard, Ofcom's largest consumer-protection fine for direct consumer harm. Between 1 Jan 2022 and 11 Sep 2024 (the day before One Touch Switch), a two-tier retention team meant only the second tier could actually process a cancel, so more than a million callers had to repeat the request. Agents used pressure, unnecessary transfers, long holds, deliberate call-drops and unlogged cancels; a commission scheme financially rewarded those behaviours. A 30% settlement discount applied after Virgin Media admitted the breach of General Condition C1.8. It had been fined for the same rule in 2018 [377].
+- **ACM, 6 May 2026: the Apr 2025 telecom cancel-barrier investigation ended in a compliance outcome, not a fine.** Nine of ten providers checked had barriers (cancel information hidden or missing; phone-only cancel; click-and-scroll sludge). ACM called these "deceptive designs". All ten have since allowed online cancel, made the information easier to find, and stopped calling back people who wanted to leave [378]. This closes the provisional item logged at [121].
+- **No 2026 US ISP or FCC cancel-maze fine was found in this pass.**
+
+### Forty-ninth-pass conclusion delta (2026-12-06 ~19:09 America/Los_Angeles)
+
+- **GAO, 13 Jul 2026 (GAO-26-108297):** CMS's HealthCare.gov controls still do not reliably stop unauthorised enrolments and plan switches by agents and brokers. Consent procedures rolled out in 2024 are "not always used", and CMS takes limited steps to confirm the consumer's identity. Access to a consumer's record is not limited to the agent of record, and consumers are not told about all agent actions. Complaints of confirmed unauthorised enrolments and switches grew **more than fourfold from 2023 through 2025**. From earlier investigative work, GAO found **at least 160,000** federal Marketplace applications in plan year 2024 had likely unauthorised changes. Some state-based Marketplaces (California, Georgia, New Mexico) already use stronger tools such as a one-time passcode. CMS said it was exploring new controls for the 2027 open-enrolment period but had not decided. Two recommendations remain **open**; HHS concurred [379].
+- **US state Black Friday / Cyber Monday 2026: consumer alerts, not new enforcement cases.** California AG Bonta, 24 Nov 2026, warns against markdowns from an "artificially inflated 'false' price" and points to SB 478 (all-in pricing from 1 Jul 2024) [380]. New York AG James, same day, warns about crossed-out prices that make a deal look better than it is, and — uniquely among the alerts read — about **AI tools that can make a purchase**: set spending limits, require human approval where available, and watch New York's Algorithmic Pricing Disclosure Act wording [381]. **No 2026 US state complaint or judgment on fake countdown timers was found this pass.**
+
+### Fiftieth-pass conclusion delta (2026-12-06 ~19:10 America/Los_Angeles)
+
+- **The KFTC guideline itself is now in hand** (September 2026 text, Consumer Policy Bureau; published with the 6 Oct press notice). It is **not legally binding**; the Electronic Commerce Act, its decrees, and the Consumer Protection Guidelines take precedence [382]. It consolidates the July 2023 voluntary guideline and the February 2025 six-type Q&A, and adds examples from a **Feb–Jul 2025 monitoring** exercise and from the September 2025 revision of the Consumer Protection Guidelines.
+- The 13 types sit in four categories: **extractive** (hidden renewal; drip pricing), **misleading** (pre-selection; false hierarchy; false discount; fake reviews; bait selling; disguised ads; trick questions), **obstructive** (cancel/withdrawal barriers; hidden information; price-comparison interference), and **pressuring** (repeated interference / nagging). Five of those are the art. 21-2 statutory bans (drip pricing, pre-selection, false hierarchy, cancel barriers, nagging); hidden renewal sits under art. 13(6) (consent before a price rise or a free-to-paid switch); the rest sit under the general art. 21(1)(1) ban on deceptive inducement, and often also the Indication/Advertisement Act.
+- On cancel barriers, the guideline is more precise than the press note already logged: complexity is judged by **click-count and menu-count (quantitative) plus how hard it is to reach the flow (qualitative)** compared with sign-up; the cancel control must sit on the **first screen after login, or one click from it**; labels should be plain ("membership cancel", "withdraw"); a post-cancel survey is allowed only if answering it is **not required to proceed**; cancel must be available **in the same channel** as sign-up (phone / email / in-person only is prohibited), with a narrow exception for identity checks, settlement, or a statutory procedure [382].
+- Sanctions, if the *Act* is breached (not the guideline): a corrective order; up to **one year's** business suspension if that order is not followed, or a surcharge in lieu of suspension; administrative fines of up to **10 million won** (arts. 13(6) and 21-2) or **20 million won** (art. 21(1) types, including sneak-into-basket and false discount) [382].
+
+### Fifty-first-pass conclusion delta (2026-12-06 ~19:11 America/Los_Angeles)
+
+- **CMA v Emma Matratzen GmbH & ors [2026] EWHC 1995 (Ch)** (Richards J, handed down 30 Jul 2026, 2:30 a.m. PT / 10:30 a.m. UK). After a trial of 3–5 Jun 2026, the court **refused** the enforcement order the CMA wanted, which would have imposed a **1:2 "fixed volume requirement"** (for every two items sold at the lower price, one must have been sold at the higher "was" or introductory price). Admitted "was/now" breaches and the May 2026 urgency-timer settlement were not enough, in the court's view, to justify that ratio. Failure to meet 1:2 is **not, by itself, a Schedule 13 infringement**. The average consumer may still treat a reference price as genuine if the trader honestly believes significant sales can be made at that price. A further hearing in Michaelmas Term 2026 was directed to fix any residual order. The CMA has **temporarily withdrawn** its online mattress-sales guidance. The case remains **open** [383][384].
+- **DFA 2026/0356(COD) re-checked on the Legislative Observatory:** still "Preparatory phase in Parliament"; committee and rapporteur still "**Pending final decision on the referral**". New interest-meeting entries appear for 1–2 Dec 2026, but they are not a rapporteur appointment [347, re-fetched].
+- **DRCF agentic-economy PDF:** still not retrieved (the published PDF URL returned an HTML challenge page).
+
+### Fifty-second-pass conclusion delta (2026-12-06 ~19:12 America/Los_Angeles)
+
+- **Digital Omnibus (procedure 2025/0360(COD)) now has a complete official Parliament file.** Joint lead committees are **ITRE** (rapporteur Aura Salla, EPP, appointed 25 Feb 2026) and **LIBE** (Marina Kaljurand, S&D, same day). IMCO (Alex Agius Saliba, 2 Mar) and JURI (Brando Benifei, 24 Feb) are opinion committees. Status: "**Awaiting committee decision**" after a 19 Jan 2026 referral. A joint draft report is dated 22 Jun 2026; JURI's opinion 11 Nov and IMCO's 20 Nov 2026 are on the file. **No plenary position has been adopted** [385]. This is the GDPR / ePrivacy / data-framework simplification package (COM(2025)837), not the Digital Fairness Act.
+- **Still not found or not retrieved:** a made number for the UK Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (legislation.gov.uk still marks them as draft); the FTC Toast complaint PDF (an official-looking URL was identified but both curl and the ftc.gov path failed); a Ryanair v CMA merits judgment (only the 24 Nov anonymity ruling in HTY remains on the record).
+
+### Fifty-third-pass conclusion delta (2026-12-06 ~19:13 America/Los_Angeles)
+
+- **ASA, 20 May 2026: Black Friday 2025 savings claims by John Lewis, Debenhams and Boots were banned.** The ads were found by the ASA's AI "Active Ad Monitoring" system, not only by public complaints. In the John Lewis ruling, a "Save £150" MacBook Air claim and a "Save £450" ASUS Zenbook claim were both **upheld as misleading**: "sold at the higher price immediately before the promotion" was not enough, 47 days at £1,099 was not accepted without at least three months of pricing history and sales volumes, and an average 12-month price was treated as irrelevant to how consumers would read the ad. The CAP Code rules used were 3.1, 3.7 and 3.17. On 18 Nov 2026 the ASA said it would run the same monitoring again around Black Friday 2026; **no 2026-sweep results were found** [386][387].
+- **Illinois AG (with the FTC and 16 other states), 13 Nov 2026: a proposed $63 million settlement with Family Dollar.** The allegation is that stores charged more at the register than the price on the shelf, tag, advertisement, website or app. The proposed order would create a **$40 million** consumer-redress fund, a **$20 million** in-store discount programme, more than **$3 million** to the states (including $188,548 for Illinois), and an independently assessed pricing-accuracy programme. This is advertised-versus-charged pricing, not a fake "was" price or a countdown-timer case [388]. **No official FTC press page for the settlement was retrieved.**
+
+### Fifty-fourth-pass conclusion delta (2026-12-06 ~19:13 America/Los_Angeles)
+
+- **FTC and 20 states sued Dollar General on 26 Oct 2026** (Ohio AG release; Middle District of Tennessee) over the same advertised-versus-register pattern as the Family Dollar proposed settlement. The suit alleges years of mislabelled prices and overcharges, "tens of thousands" of consumer complaints, and a failure to fix the problem despite management knowledge. Ohio had already settled with the company for **$1 million** in 2023 after a November 2022 case, and says overcharges continued. The claims are **allegations in a live case, not findings** [389]. The other named co-plaintiffs are Alabama, Arizona, Arkansas, California, Connecticut, Florida, Illinois, Iowa, Kansas, Louisiana, Michigan, Mississippi, Nebraska, New Jersey, North Carolina, Oklahoma, Tennessee, Utah and Wisconsin. An official FTC complaint PDF was not retrieved (search.ftc.gov failed in this session).
+
+### Fifty-fifth-pass conclusion delta (2026-12-06 ~19:14 America/Los_Angeles)
+
+- **NY AG, 28 Oct 2026: Frank W. Cawood & Associates (FC&A Publishing) settled a "free, no-risk preview" book scheme aimed at seniors.** Penalty **$23,500**, plus full refunds for eligible New York trial shipments in the last six years, and a permanent end to the programme in New York. Large, bold "free trial" / "no risk" copy hid the payment terms in small print on the return card; a free booklet made the book itself look free; a box was **pre-checked** for a "no-risk" trial "without any obligation." People who took the trial then got an invoice for the $36 book plus shipping and tax (**$49.68**), had to pay to send the book back, and, if they did neither, received escalating "Overdue Account" / "PAST DUE!" demands with late fees. Post-signup materials did not mention the trial or how to leave it without paying. The company had logged more than **650** caregiver calls (2018–2024) and knew many recipients might have memory loss or dementia [390].
+
+### Fifty-sixth-pass conclusion delta (2026-12-06 ~19:14 America/Los_Angeles)
+
+- **Brazil's Chamber of Deputies, 3 Dec 2026, approved PL 4.675/2025** (311 votes to 160), a digital-markets bill that would give CADE new, preventive tools over "systemically relevant" platforms. The official CADE note is the source used here. After the Chamber vote the bill goes to the **Senate**; substantial Senate changes would send it back to the Chamber before any presidential sanction. Designation would not be automatic: a group would need annual gross revenue above **R$ 50 billion** worldwide or **R$ 5 billion** in Brazil, plus an economic analysis, and special obligations would need a second administrative process and a decision of CADE's Tribunal. Among the measures listed are transparency, data portability, interoperability, non-discriminatory access, and **"liberdade de escolha dos usuários"** (users' freedom of choice). The CADE note does **not** use the term dark patterns or describe a ban on manipulative interfaces; those claims in secondary coverage are not used [391]. FTC click-to-cancel remains at the March 2026 ANPRM stage; no NPRM was found.
+
+### Fifty-seventh-pass conclusion delta (2026-12-06 ~19:15 America/Los_Angeles)
+
+- **The Carranza complaint text is now in hand, but it is still not verified on the San Francisco Superior Court site.** Courthouse News hosts an eight-page *Edwin Carranza v. Uber Technologies, Inc.* class-action complaint for San Francisco Superior Court [392]. The caption's case-number line is **blank** (no file stamp), so this copy does not itself prove Plainsite's CGC-26-638829 (8 Jul 2026) listing [358]. The court's own query tool remains behind a captcha.
+- The pleading is **allegations only**. It is a California class of Driver-App drivers and couriers from **March 2022** until the challenged conduct stops. Claims: UCL, FAL, invasion of privacy, intrusion upon seclusion, negligent misrepresentation, implied covenant of good faith and fair dealing, and unjust enrichment (in the alternative). The theory is that Uber uses required Driver Data (location, acceptance and rejection patterns, cancellations, and more) in a black-box "Upfront Fares" algorithm, rolled out in July 2022, to predict the **lowest trip amount a driver will accept**, despite a public representation that "Upfront Fares are not personalized." The complaint also alleges personalized "quests," surge and heat-map signals, throttling, and, as to the plaintiff, **fake surges** that pulled him off his preferred area and left him idling [392].
+
+### Fifty-eighth-pass conclusion delta (2026-12-06 ~19:17 America/Los_Angeles)
+
+- **The FTC/states Toast complaint is now in hand.** It is Case **3:26-cv-12705**, N.D. Cal., Document 1, filed **29 Oct 2026**, 71 pages, from the Nebraska AG site [393]. Defendants: **Toast, Inc.; Toast Processing Services, LLC; Stratex Holdco, LLC; Strategy Execution Partners LLC; and Xtra Chef, LLC**. Plaintiffs: the FTC; the attorneys general of **Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah**; and the People of California through Los Angeles County Counsel and the San Francisco City Attorney. Claims include FTC Act § 5(a) and **ROSCA**. The complaint alleges a "$0" hardware pitch that is not true, a "24/7/365" support claim that customers say they cannot use, a **Byzantine** cancel process (no online cancel even though enrolment is online; 30 days' written "intent not to renew," buried on page 11 of a 25-page Merchant Agreement that need not be opened at sign-up), unexpected ETFs (one example **$5,318.87** after four years; another invoice for **$17,030.74** before any equipment arrived), continued billing after cancel, a hidden **$0.99** fee on every online order over $10 that went entirely to Toast, and "at least tens of thousands" of complaints. These remain **allegations**.
+- **CVS Pharmacy, stipulated judgment, 4 Dec 2026, Sonoma County Superior Court, case 26CV07824 (e-filed 3 Dec 2026, 12:31 p.m. PT):** civil penalties of **$6 million**, plus **$160,563.82** in investigative costs and **$100,000** cy pres, totalling **$6,260,563.82**. About 801 California stores. The allegation was charging more than the lowest advertised or posted shelf price. A five-year statewide price-accuracy programme, and a "Scan Right Guarantee" of a free item at $5 or under (or $5 off plus a refund of the overcharge above $5). Led by the Sonoma DA with Los Angeles, Orange, San Bernardino, San Diego, Santa Cruz and Ventura [394][395].
 
 ## Lever-by-lever corporate / commercial examples
 
@@ -2365,6 +2473,723 @@ Points 12–14 (Part I) also blacklist drip pricing, false "limited time" offers
 336. EU Law Live — OJ: Preliminary reference from a Spanish court on charging for cabin hand luggage (7 Sep 2026; C-547/26; secondary summary of the OJ notice). https://eulawlive.com/oj-preliminary-reference-from-a-spanish-court-on-charging-for-cabin-hand-luggage/
 337. ACCC — Webjet to pay $9m in penalties for misleading statements about airfare prices and bookings (28 Jul 2025). https://www.accc.gov.au/media-release/webjet-to-pay-9m-in-penalties-for-misleading-statements-about-airfare-prices-and-bookings
 
+## Continued research (forty-first pass)
+
+*2026-12-06, America/Los_Angeles. Topic: pending outcomes since 21 Nov 2026.*
+
+### 1. FTC v. Uber — dates now from primary orders
+| Item | Status as of 6 Dec 2026 | Source |
+| --- | --- | --- |
+| Fact discovery cutoff | **16 Dec 2026**, verified. ECF 307 (30 Oct 2026) discusses the 1% sample as doable "by the December 16, 2026 close of fact discovery", after the ECF 294 extension. The joint CMS dated 9 Nov (ECF 313) repeats: "Fact discovery is scheduled to close on December 16, 2026." This supersedes the pass-36 "unverified" flag on that date | [338][339] |
+| Discovery status report | Due **11 Dec 2026** (ECF 323, already logged [310]). Not yet due; no later public status report found | [310] |
+| Trial | No primary changing the previously logged 25 Oct 2027 bench trial was found this pass | — |
+
+### 2. DSA — Meta commitments and a new preliminary finding
+| Strand | Date | Outcome | MINDSPACE note | Source |
+| --- | --- | --- | --- | --- |
+| Meta notice-and-action + internal complaints (opened 30 Apr 2024; preliminary findings Oct 2025) | **30 Nov 2026**, IP/26/2616 | **Closed by legally binding commitments.** Notice-and-action: **two clicks** instead of 11–20; pre-fill URL/name; category list instead of a legal explanation; separate illegal-content reports from terms-of-service reports; "**Removing any emotionally manipulative language** … such as prompts urging users to consult a lawyer before reporting illegal content." Appeals: a text box plus up to three attachments. Implement within four months. Arts 16(1), 25(1), 20(3) DSA. Two closing decisions in the same proceedings (conditions for continuing "not met") | This is a **sludge cure** (Defaults / Salience) plus an **Affect** cure. It is the first DSA commitment decision that names emotionally manipulative copy | [340] |
+| Meta scam advertisements (same April 2024 proceedings) | **3 Dec 2026**, IP/26/2670 | **Preliminary findings** of a DSA breach: Meta "did not adequately analyse and assess" the risk; "millions" of deceptive ads, "billions of impressions". Tactics include AI-generated impersonation of public figures. Mitigation and reporting tools found weak. Right of defence; Board to be consulted; possible non-compliance decision, fine up to 6% worldwide turnover. The 30 Nov release already said this strand, plus disinformation and political-visibility, **continues** | Deceptive ads / risk assessment, not a classic dark-pattern interface finding | [340][341] |
+| TikTok addictive design; TikTok "For You" rabbit holes; Meta addictive design | Unchanged | Still preliminary. No final non-compliance decision found since 21 Nov | — | [147][246][148] |
+
+### 3. Platform Work Directive — deadline day
+- **Commission, 2 Dec 2026 [342]:** "Today marks the deadline for EU countries to incorporate the Platform Work Directive into national law." The statement lists the Directive's algorithmic-management rights (information, human review, contesting decisions) and says the Commission "will soon propose the Quality Jobs Act". It does **not** name which Member States notified transposition measures, and it does not open infringement proceedings in this text.
+- **ETUC, 2 Dec 2026 [343] (secondary, union Observatory):** "Slovakia, Italy, Estonia and Lithuania are the only countries that have met the December 2 deadline." EUobserver (3 Dec, also secondary) reports the same four and quotes a Commission spokesperson that "most member states have not yet communicated national incorporation measures" and that Bulgaria, Sweden and Czechia had implemented *parts*. Those spokesperson remarks were not located in a Commission primary.
+
+### 4. Ryanair v CMA — hearing held; merits judgment not found
+- The CMA case page is still last updated **30 Sep 2026** and still describes the 24–26 Nov rolled-up hearing as listed, not decided [333].
+- [2026] EWHC 3075 (Admin) (Steyn J, **24 Nov 2026**) is a judgment in *R (HTY and HTN) v CMA*, AC-2026-LON-001128, on whether to discharge an anonymity order. It notes that the claim "has been listed together with" Ryanair, AC-2026-LON-003660, "for a three-day rolled-up hearing beginning today" [344]. It does not decide the legality of the information notices.
+- MLex (25 Nov, secondary, paywalled snippet) reported argument during the hearing. **A published merits judgment in the Ryanair claim was not found.**
+
+### 5. Character.AI sale — auction complete, court approval pending
+- Company announcement, 2 Dec 2026 [345]: Section 363 auction completed. **Smirks and Pangs Acquisition LLC** is the successful bidder for the consumer platform (brand, website, mobile apps, AI models and certain other assets) at "**over $32 million in cash and other valuable consideration**". **Disney Worldwide Services, Inc.** (the stalking-horse bidder) is the successful bidder for a non-exclusive, perpetual licence of certain IP plus certain company claims, for **$20 million**. Immersive Holdings LLC is the backup bidder for the platform assets.
+- The company says this "is not a sale of user data to a data buyer" and that "**No accounts of under-18 users, or their associated data, will be transferred**".
+- Both deals need Bankruptcy Court (D. Del.) approval. Hearing "**currently scheduled for December 7 and 8, 2026**"; anticipated close "on or about December 31, 2026". **Not yet approved.**
+
+### 6. Other pending items re-checked
+| Item | Result this pass | Source |
+| --- | --- | --- |
+| CMA Microsoft 365 / Copilot | Still **open**. Timetable: "July to December 2026 … next case update by the end of 2026". No finding | [346] |
+| ACCC v Microsoft | No judgment or new procedural milestone found | — |
+| AGCM PS13129 decision text | Still **not found** (opening notice and 24 Sep commitments rejection remain the public texts) | [283][284] |
+| DFA 2026/0356(COD) | OEIL still "**Preparatory phase in Parliament**"; committee responsible / rapporteur: "**Pending final decision on the referral**". A 10 Nov 2026 interest-meeting entry lists Kim van Sparrentak as an IMCO **shadow** rapporteur, which is not an appointment of the file rapporteur | [347] |
+| EP Digital Omnibus position | **Not adopted** (no EP plenary/mandate text found). Secondary reports of paused talks are not used as a finding | — |
+| CJEU C-547/26 | No hearing date, Advocate General opinion or order found beyond the 7 Sep 2026 OJ notice already logged [336] | — |
+| Uber India CCPA order | CCPA "Orders Issued" page, fetched 6 Dec 2026, lists the Ola dark-pattern order and has **no Uber entry** | [348] |
+
+### Sources (continued — forty-first pass)
+338. FTC v. Uber, N.D. Cal. No. 4:25-cv-03477 — Discovery Order, ECF 307 (Hixson, M.J., filed 30 Oct 2026). https://storage.courtlistener.com/recap/gov.uscourts.cand.448273/gov.uscourts.cand.448273.307.0.pdf
+339. FTC v. Uber — Joint Case Management Statement, ECF 313 (dated 9 Nov 2026). https://storage.courtlistener.com/recap/gov.uscourts.cand.448273/gov.uscourts.cand.448273.313.0.pdf
+340. European Commission — Press release IP/26/2616: Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation (30 Nov 2026). https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2616/IP_26_2616_EN.pdf
+341. European Commission — Press release IP/26/2670: Commission preliminarily finds Meta in breach of the DSA for failure to protect Instagram and Facebook users from scam advertisements (3 Dec 2026). https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2670/IP_26_2670_EN.pdf
+342. European Commission, DG EMPL — Commission calls for EU platform work rules to become a reality across EU countries (2 Dec 2026). https://employment-social-affairs.ec.europa.eu/news/commission-calls-eu-platform-work-rules-become-reality-across-eu-countries-2026-12-02_en
+343. ETUC — 23 member states fail to deliver platform work directive (2 Dec 2026; secondary, union Observatory). https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive
+344. *R (HTY and HTN) v Competition and Markets Authority* [2026] EWHC 3075 (Admin) (Steyn J, 24 Nov 2026; anonymity only; notes the joint listing with Ryanair AC-2026-LON-003660). https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3075/data.pdf
+345. Character.ai — Announces Successful Completion of Section 363 Sales Auction (2 Dec 2026; company announcement). https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
+346. CMA — Microsoft: consumer protection enforcement case (opened 27 Jul 2026; page fetched 6 Dec 2026, still open). https://www.gov.uk/cma-cases/microsoft-consumer-protection-enforcement-case
+347. European Parliament Legislative Observatory — Procedure file 2026/0356(COD), Digital Fairness Act (fetched 6 Dec 2026). https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0356(COD)
+348. Central Consumer Protection Authority (India) — Orders Issued (page fetched 6 Dec 2026; no Uber order listed). https://ccpa.doca.gov.in/ccpa-orders
+
+## Continued research (forty-second pass)
+
+*2026-12-06, America/Los_Angeles. Topic: remaining gaps, plus holiday-season fake urgency and AI-agent checkout.*
+
+### 1. Gaps re-checked
+| Gap | Result | Source |
+| --- | --- | --- |
+| Mercado Pago behavioural unit | **Not found.** UdeSA profile: Senlle "Lidera el Área de Consumer Credits de Mercado Pago, estando a cargo del negocio y la evolución del producto", and is academic coordinator of a Behavioral Business programme. That is a Credits role, consistent with the earlier Common Cents Lab credits work [116], not a named BE unit | [349] |
+| Mercado Pago BE language in product marketing | MP México blog, 21 Jul 2026, "Equipo Mercado Pago": explains loss aversion, present bias and anchoring, then describes wallet features (real-time balance, scheduled payments, splitting balances) as making "la decisión correcta … la más accesible" | [350] |
+| Charity-donation default enforcement | **Not found** (no new order or fine since the UK guidance of 18 Nov 2025 [316]) | — |
+| Carranza v. Uber docket no. | Complaint PDF is unnumbered. Plainsite (**secondary**) lists S.F. Superior **CGC-26-638829** (Carranza, 8 Jul 2026) and **CGC-26-638686** (Colopy, 1 Jul 2026). The court's own case-search page was not successfully queried. Treat as unverified until a court or PACER record is seen | [358] |
+| Uber India CCPA order | Still **not found** (CCPA orders page, 6 Dec) | [348] |
+| AGCM PS13129 decision text | Still **not found** | — |
+
+### 2. CMA drip-pricing wave of 18 Nov 2026 (not logged in pass 40)
+The 18 Nov 2026 press release [351] opens three investigations, with no findings yet:
+
+| Firm | Concern | Lever |
+| --- | --- | --- |
+| Bannatyne Health Club | Joining fees and charges to access facilities added later, not shown upfront | Salience (drip) |
+| Caledonian Leisure Ltd (Caledonian Travel) | Whether the total includes mandatory fees such as single-person supplements and city taxes | Salience |
+| Secret Escapes | Mandatory ATOL fees, local taxes and resort fees, and the accurate price of components such as flights, missing from the starting total for package holidays | Salience |
+
+Programme numbers in the same release: **23 businesses** investigated since the DMCCA consumer powers began; **£2.3 million** in refunds and **more than £12 million** in fines to date. (Pass 40's 14 Oct blog had >£2.3M redress and >£11.8M fines since Apr 2026 [335]; this is a later official total.) An open letter to retailers on delivery-fee disclosure ahead of Christmas is mentioned; the letter itself was not fetched this pass.
+
+### 3. ACCC — Black Friday urgency and reference prices
+- **10 Nov 2026 warning [352]:** third Black Friday / Cyber Monday sweep, and the first to cover websites, emails and social media. The listed patterns are: "sitewide"/"storewide" claims with large exclusions; time-limited offers and countdown timers that continue past the stated end; scarcity / low-stock and misleading testimonials; sale prices compared with a reference price at which the item was "never, or not recently, sold". Deputy Chair Lowe: retailers "should not be relying on fine print disclaimers or exclusions to qualify the headline message". **Lever:** Salience and fake-urgency Affect, plus Messenger (false "sale" authority).
+- **Outcomes from earlier sweeps, paid Sep 2026:**
+  - **digiDirect** (Digital Imaging Express Pty Ltd), 21 Sep 2026: **$99,000** (five infringement notices). Court-enforceable undertaking; the company **admitted** the claims were misleading. Example: a mini keyboard at $149 with a $229 strikethrough, "price slashed", when the higher price was rarely advertised and almost never sold [353].
+  - **James Lane** (The Sleeping Giant Pty Ltd): infringement notice 2627/12, ACL s 29(1)(i), paid **18 Sep 2026**. Amount **not stated** on the register page fetched [354].
+  - **Vuly Play Group** (Systems Operations Pty Ltd): notices 2627/13 and 2627/14, ACL s 29(1)(i), paid **17 Sep 2026**. Amount **not stated** on the register page fetched [355]. The 10 Nov warning attributes both, with digiDirect, to "false and misleading representations about their Black Friday Sales".
+- **A results release for the 2026 sweep itself was not found** as of 6 Dec 2026. An AFR article of that date is secondary and is not used as a substitute for an ACCC primary.
+
+### 4. Agentic commerce — dark patterns named, no case yet
+- CMA, *Agentic AI and consumers*, updated **30 Oct 2026** [356] (a different paper from the earlier compliance guidance [170]):
+  - "Hyper-personalisation and adaptive behaviour within agents may heighten the risk of manipulative design practices (harmful choice architecture or 'dark patterns'), especially where agents optimise for engagement, conversion, or other commercial objectives."
+  - "More granular and persistent personalisation could make any steering less visible to consumers, weaken informed choice, and increase the risk of dark patterns being deployed at scale."
+  - Consumer-law risks in a shopping/switching example include "hidden incentives or biased recommendations". Safeguards listed: disclose limitations and affiliations; "mandatory confirmation for high-risk actions"; audit logs and liability if the agent acts outside instructions.
+  - "It is the effects on consumer decision-making, not the novelty of the technology, that matter most."
+- DRCF members (CMA, FCA, ICO, Ofcom) published a joint statement the same day. The landing page says they are preparing for personal AI agents and that existing legal frameworks apply [357]. The statement PDF was not retrieved (Cloudflare challenge).
+- **Enforcement against an AI-agent checkout: not found.**
+
+### Sources (continued — forty-second pass)
+349. Universidad de San Andrés, Educación Ejecutiva — profile: Senlle, Sebastián Ezequiel (fetched 6 Dec 2026). https://exed.udesa.edu.ar/perfiles/senlle-sebastian-ezequiel/
+350. Mercado Pago México — Finanzas conductuales: por qué tomamos malas decisiones con el dinero (21 Jul 2026; "Equipo Mercado Pago"). https://www.mercadopago.com.mx/blog/finanzas-conductuales-decisiones-dinero
+351. CMA — Travel and leisure businesses investigated over pricing practices (18 Nov 2026; Bannatyne, Secret Escapes, Caledonian Travel). https://www.gov.uk/government/news/travel-and-leisure-businesses-investigated-over-pricing-practices
+352. ACCC — ACCC warns against misleading 'storewide' or 'limited time' Black Friday sales claims (10 Nov 2026). https://www.accc.gov.au/media-release/accc-warns-against-misleading-storewide-or-limited-time-black-friday-sales-claims
+353. ACCC — digiDirect pays penalties and admits to making misleading strikethrough discount claims (21 Sep 2026; $99,000). https://www.accc.gov.au/media-release/digidirect-pays-penalties-and-admits-to-making-misleading-strikethrough-discount-claims
+354. ACCC Infringement Notices Register — The Sleeping Giant Pty Ltd trading as James Lane (paid 18 Sep 2026; notice 2627/12; ACL s 29(1)(i); amount not stated on the page fetched). https://www.accc.gov.au/public-registers/infringement-notices-register/the-sleeping-giant-pty-ltd-trading-as-james-lane
+355. ACCC Infringement Notices Register — Systems Operations Pty Ltd trading as Vuly Play Group (paid 17 Sep 2026; notices 2627/13, 2627/14; ACL s 29(1)(i); amount not stated on the page fetched). https://www.accc.gov.au/public-registers/infringement-notices-register/systems-operations-pty-ltd-trading-as-vuly-play-group
+356. CMA — Agentic AI and consumers (updated 30 Oct 2026). https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers
+357. DRCF — Protecting people and businesses in an agentic economy: A Joint Statement by DRCF Members (30 Oct 2026; landing page only; PDF not retrieved). https://www.drcf.org.uk/publications/joint-statements/joint-statement-on-protecting-people-and-businesses-in-an-agentic-economy
+358. PlainSite (secondary docket aggregator) — Uber Technologies, Inc. litigation table, listing CGC-26-638829 (Carranza, 8 Jul 2026) and CGC-26-638686 (Colopy, 1 Jul 2026). https://www.plainsite.org/profiles/uber-technologies-inc/table-sec
+
+## Continued research (forty-third pass)
+
+*2026-12-06, America/Los_Angeles. Topic: new enforcement and regulation since the last passes, including a fresh dark-pattern decision.*
+
+### 1. UOKiK × Juice Plus+ — decision RLU-6/2026 (3 Dec 2026)
+Primary: UOKiK press page of 3 Dec 2026 [359]. The decision PDF was listed on that page but not downloaded this pass; the account below is from the official press text. The decision is **not legally final** (the company may appeal).
+
+| Practice | What UOKiK found | Lever |
+| --- | --- | --- |
+| Subscription as the default basket | Regular deliveries were the default purchase option. Some products could be bought once; others only on subscription. Auto-renewal every four months was "zapisana drobnym drukiem na dole strony" (fine print at the bottom of the page) and was not clearly stated in later purchase steps or in the confirmation. A later right to cancel does not excuse the failure to say, before purchase, that a subscription is being formed | Defaults, Salience |
+| Pre-selected instalments + drip price | The firm "automatycznie zaznaczała za konsumenta" (automatically ticked for the consumer) payment in four instalments. Each instalment added **11.75 zł**, **47 zł** in total. The amount shown under the product name was **one instalment**, not the full price; the total was "mniej widoczne". Changing the payment method, and seeing the full price, took extra action | Defaults, Salience |
+| After-sale information | Wrong or incomplete information on withdrawal and complaints (including too short a complaints period on invoices). Email confirmations omitted the full instalment price, some payment terms, and, for auto-renewing orders, the contract term and how to end it | Salience, sludge on exit |
+
+- UOKiK's own words: automatic instalment ticking and the way the price was shown "miały cechy dark patterns, czyli zwodniczych interfejsów" and "mogły utrudniać konsumentom podjęcie świadomych wyborów".
+- Penalty: **1.8 million zł** in total for infringing collective consumer interests. The company must individually inform customers who have been supplement buyers since **1 Jan 2021**, and must publish the decision on its website and Facebook. It had already dropped four of the five practices; the decision orders it to stop the fifth (confirming the contract on a durable medium).
+- **Detection parallel:** this is the same stacked Defaults + Salience pattern as Marks Electrical (pre-selected extras) and Hopper (pre-selected add-on fees below the fold), applied to supplements.
+
+### 2. India — E-Commerce Amendment Rules, 2026 (in force 1 Jan 2027)
+- **Gazette of India** Extraordinary, CG-DL-E-10092026-276125, New Delhi, Wednesday, September 2026 [360]. English operative text (as extracted):
+  - After the existing search-result rule, a new clause bars an entity from "mislead[ing] users by manipulating search result or search indexes having regard to the search query of the user."
+  - Sponsored listings "shall be distinctly identified with clear and prominent disclosures."
+  - A price-reduction announcement must show the "prior price" with the reduced price. **"prior price" means the lowest price of a good or service thirty days prior to the announcement of price reduction.**
+  - "Every e-commerce entity shall comply with the Guidelines for Prevention and Regulation of Dark Patterns, 2023 and also conduct yearly self-audit to ensure that its platform is free from dark patterns and a certificate to this effect shall be displayed prominently."
+- **PIB, 10 Sep 2026 [361]:** the Department of Consumer Affairs announces the Amendment Rules and states they "shall come into force from January 1, 2027." It also lists a ban on collecting bundled fees for unrelated services (with a loyalty/membership exception) and a requirement of "express and affirmative consent" before using consumer information for specified purposes. Those two points are taken from the PIB summary; they were not separately re-read in the Gazette extract.
+- **Lever map:** the 30-day "prior price" rule is a reference-price / anchoring control (Salience). Making the 2023 Guidelines binding, plus a public annual certificate, turns a soft guideline into a justiciable design duty for every e-commerce entity. This was not logged in the September–November 2026 passes.
+
+### 3. Other pending items re-checked this pass
+| Item | Result |
+| --- | --- |
+| FTC negative-option / click-to-cancel rule | Still the 13 Mar 2026 ANPRM. **No NPRM found** |
+| CPC virtual-currency actions (30 Sep 2026, nine firms) | Follow-up outcomes **not found** |
+| CMA Trainline / Virgin Atlantic / RED | Case pages still open; no provisional infringement notice found |
+
+### Sources (continued — forty-third pass)
+359. UOKiK — 1,8 mln zł kary za praktyki przy sprzedaży suplementów (3 Dec 2026; decision RLU-6/2026 v The Juice Plus+ Company Europe; not final). https://uokik.gov.pl/blisko-2-mln-zl-kary-za-praktyki-przy-sprzedazy-suplementow
+360. Gazette of India, Extraordinary, CG-DL-E-10092026-276125 — Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (New Delhi, Wednesday, September 2026). https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789127949.pdf
+361. Press Information Bureau (India) — Government amends E-Commerce Rules to strengthen consumer protection and promote transparency (10 Sep 2026; in force 1 Jan 2027). https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2308759&lang=1&reg=3
+
+## Continued research (forty-fourth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: UK subscription SI approval since 21 Nov; a missed US cancel-sludge suit; the CMA's pre-Christmas delivery-fee letter.*
+
+### 1. UK Consumer Subscription Contracts Regulations — parliamentary approval
+The draft instrument, already logged as laid on 19 Oct 2026 and due in force 1 Jan 2027 [159], has completed the draft-affirmative process:
+
+| Date | Step | Source |
+| --- | --- | --- |
+| 19 Oct 2026 | Laid in both Houses (already logged) | [159][362] |
+| 3 Nov 2026 | Lords Secondary Legislation Scrutiny Committee drew it to the special attention of the House (politically or legally important / public-policy interest) | [362] |
+| 4 Nov 2026 | Joint Committee on Statutory Instruments: not drawn to special attention | [362] |
+| 23 Nov 2026 | Commons Delegated Legislation Committee considered and approved consideration | [362] |
+| **24 Nov 2026** | **House of Commons approved the instrument** | [362] |
+| 25 Nov 2026 | Lords Grand Committee considered and approved consideration | [362] |
+| **30 Nov 2026** | **House of Lords approved the instrument.** The procedure record then marks "Instrument can be made (signed into law)" and "Procedure concluded" | [362] |
+
+- **Not found:** a made SI number, or a legislation.gov.uk "made" text. The legislation.gov.uk draft page, re-fetched 6 Dec, still carried the "has not yet been made as a UK Statutory Instrument" banner [159]. Approval is not the same as the instrument having been signed.
+- The substance (reminder notices, renewal cooling-off, online exit) is unchanged from the already-logged draft.
+
+### 2. FTC and states v. Toast — cancel sludge in restaurant software (filed 29 Oct 2026)
+This suit was missed in the 21 Nov passes. The complaint PDF at the FTC's document library could not be retrieved (curl returned an empty body; a later fetch returned HTTP 500), so the account below is taken only from two co-plaintiff Attorney General releases, not from the complaint text.
+
+| Item | What the AG releases say | Source |
+| --- | --- | --- |
+| Court / date | Filed 29 Oct 2026, N.D. Cal. | [363][364] |
+| Plaintiffs (Nebraska AG) | FTC; the People of California by the Los Angeles County Counsel and the San Francisco City Attorney; AGs of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah | [363] |
+| Plaintiffs (Colorado AG) | Names a shorter list ("Arizona, Colorado, Nebraska and Oklahoma" plus the FTC). The two captions were not reconciled because the complaint was not retrieved | [364] |
+| Conduct alleged | "$0" hardware/software under some plans, but undisclosed fees and potential early-termination charges; a **$0.99** fee without adequate disclosure; no simple online cancel — written notice, multiple customer-service contacts and, in some cases, sales pitches; one customer allegedly charged **$5,318.87** after cancelling; Toast Capital loans said to accelerate if the merchant cancels or switches providers; "24/7/365" support alleged to be false | [363][364] |
+| Legal hooks | Colorado AG: ROSCA and Colorado's auto-renewal statute, plus FTC Act claims described as false or misleading subscription and financing claims and no simple cancel mechanism | [364] |
+| Relief sought | Permanent injunction, monetary relief, civil penalties | [364] |
+
+- **Lever / detection:** this is the Adobe / Amazon cancel-maze pattern applied to **small-business** subscribers: enrol online, cancel only in writing, retention pitches, then a surprise ETF. Treat "consumer" here as the restaurant customer of the subscription, as the complaints (per the AGs) do.
+
+### 3. CMA open letter — mandatory delivery fees in the headline price (2 Nov 2026)
+The 18 Nov drip-pricing release [351] referred to a pre-Christmas open letter; it was not fetched in pass 42.
+
+- **Rule, as stated in the letter [365]:** if the customer must pay a delivery (or collection) charge to buy the product, "the total price including the minimum mandatory delivery charge must be shown … throughout the sales process." The total must appear "at every stage of the purchase process where a price is given, including advertising, product pages, carts and baskets, checkout and payment pages."
+- Optional delivery charges must be told "clearly throughout"; customers "should not have to search through separate pages, hidden menus or expandable sections."
+- The same duty applies to marketplaces, comparison sites and search engines: when items from different traders are listed, "the price of delivery should be included in the total price of each product."
+- Non-compliant patterns the CMA says it is watching: product prices that omit a mandatory delivery charge; basket or order-summary totals that omit it; optional-fee information behind links or drop-downs; delivery charges disclosed only late in checkout.
+- Enforcement already on the books, per the letter: drip-pricing action against **4 businesses**, fines totalling more than **£5.1 million**, refunds more than **£1.35 million**. (Later official totals in the 18 Nov release [351] are larger, covering the wider DMCCA programme.)
+- **Lever:** Salience (drip / partitioned delivery). This is the same "first price is the price they pay" line as the travel investigations.
+
+### Sources (continued — forty-fourth pass)
+362. UK Parliament procedure browser — Work package for Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (Commons approval 24 Nov 2026; Lords approval 30 Nov 2026; "Instrument can be made"). https://api.parliament.uk/procedure-browser/work-packages/zCTwHUN0
+363. Nebraska Attorney General — Nebraska, FTC, and Partnering States Sue Toast Inc. over Hidden and Unauthorized Fees and Other Unlawful Conduct (29 Oct 2026). https://ago.nebraska.gov/news/nebraska-ftc-and-partnering-states-sue-toast-inc-over-hidden-and-unauthorized-fees-and-other
+364. Colorado Attorney General — Attorney General Phil Weiser joins lawsuit against Toast for harming restaurant owners and violating subscription auto-renewal law (29 Oct 2026). https://coag.gov/press-releases/weiser-sues-toast-for-harming-restaurant-owners-and-violating-auto-renewal-law/
+365. CMA — Open letter to online retailers: including mandatory delivery fees in the total price (2 Nov 2026). https://www.gov.uk/government/publications/online-retailers-including-mandatory-delivery-fees-in-the-total-price/open-letter-to-online-retailers-including-mandatory-delivery-fees-in-the-total-price
+
+## Continued research (forty-fifth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: East Asian rule-making on dark patterns, missed in earlier 2026 passes.*
+
+### 1. Japan — CAA study-group interim report (10 Sep 2026)
+Primary: *デジタル取引・特定商取引法等検討会 中間取りまとめ*, 令和8年9月10日 [366]. The report cites the OECD 2022 definition of dark (commercial) patterns: practices that "誘導し、欺き、強要し又は操って、多くの場合消費者の最善の利益とはならない選択を消費者に行わせるもの", and the OECD's seven typical types.
+
+**Diagnosis**
+- Online UI that "歪める" (distorts) choice is increasing. A running example is an "お試し" (trial / one-off) presentation that is in fact a regular subscription.
+- Dark patterns are cheap to deploy and reach a much larger audience than offline analogues, so the harm can be "際立って大きい".
+- Existing law has been used in part, but it is not clear enough for current internet trade, and **aggressive** displays that intimidate, annoy or cause anxiety are not covered.
+
+**Recommended direction**
+- Focus on techniques that mislead, or that use intimidation, annoyance or anxiety to push an unwanted application. Ordinary clear display and a smooth purchase flow should not be chilled.
+- Because the methods are diverse and change quickly, "個別の手法をあらかじめ列挙し尽くすことは困難" — so a **somewhat comprehensive** rule should be considered, with **blacklists and lawful patterns** set out in subordinate rules or guidelines for foreseeability, after hearing experts and businesses and looking at foreign measures.
+
+**Examples floated for later drafting**
+- Core terms — payment amounts (including penalties), quantity, contract term — presented so that a typical consumer exercising ordinary care cannot accurately and easily understand them.
+- **False** reviews, usage or stock information, or flash-sale claims.
+- Repeated operations, or intimidating wording, used to push the consumer to apply or contract.
+- **Cancel (section 4):** "解約手続を不当に遅延させる行為" or a cancel process that is, without a reasonable ground, "過度に複雑" compared with the sign-up process should be made an unlawful practice.
+
+The Cabinet Office Consumer Committee placed the interim report on the agenda of its 502nd meeting on **10 Nov 2026** [367]. No government bill text, and no official timetable for introduction, was found in a primary source.
+
+### 2. Korea — KFTC "Online interface operation guideline for preventing dark patterns" (6 Oct 2026)
+The official consumer-policy reprint of the KFTC (소비자거래정책과) release [368], dated 6 Oct 2026, describes a new guideline that **consolidates** the July 2023 self-regulation guideline and the February 2025 six-type Q&A, and adds concrete violation examples from monitoring and enforcement. It is not a new statute; the E-Commerce Act bans themselves (in force 14 Feb 2025) were already logged.
+
+| Item | What the release says |
+| --- | --- |
+| Scope | **13 types**, each with concept and harm, core duties, detailed cautions, and worked examples, plus a Q&A on disputed points |
+| Statutory hooks restated | Art. 21(1)(1): deceptive inducement or obstruction of withdrawal; Art. 21-2(1): five bans — ① drip pricing, ② preselection of a particular option, ③ false hierarchy, ④ obstruction of cancel/withdrawal, ⑤ repeated interference; Art. 13(6): consent and notice for a price rise or a free-to-paid conversion |
+| Cancel / withdrawal (highlighted) | Do not hide the button under labels such as "개인정보 수정" (edit personal information) or "보안설정" (security settings). Place it on the first screen after login, or on a screen (such as "마이페이지") reached in **one click** from that first screen |
+| Process | Business-group comments 24 Aug–3 Sep 2026; a briefing on 7 Sep |
+
+The guideline PDF itself was listed but not successfully parsed this pass; the account above is from the official reprint of the press text. **Lever map:** the one-click-from-home cancel recommendation is a sludge / Defaults symmetry rule, in the same family as the US click-to-cancel idea and the UK subscription exit duty.
+
+### 3. Brazil ANPD — not logged as a dark-pattern instrument
+ANPD opened a public consultation on 15 Oct 2026 (closed 30 Nov) to update its 2023 penalty-scale regulation for new powers under the Digital Children's Statute and related decrees [consultation page not used as a dark-pattern source]. The official news text names age-assurance and violence-against-women duties, not dark patterns. Secondary articles that read dark patterns into the draft were not checked against the draft text and are not cited.
+
+### Sources (continued — forty-fifth pass)
+366. Japan Consumer Affairs Agency — デジタル取引・特定商取引法等検討会 中間取りまとめ (10 Sep 2026). https://www.caa.go.jp/policies/policy/consumer_transaction/meeting_materials/review_meeting_005/assets/consumer_transaction_cms101_260910_01.pdf
+367. Cabinet Office, Consumer Committee — 第502回 消費者委員会本会議, 10 Nov 2026 (agenda includes the interim report). https://www.cao.go.jp/consumer/iinkai/2026/502/shiryou/index.html
+368. Korean Consumer Policy Committee (official reprint of the KFTC 소비자거래정책과 release) — 공정위, 「다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인」 배포 (6 Oct 2026). https://www.consumer.go.kr/ccp/user/bbs/ccp/41/38/bbsDataView/1056.do?bbsDataCategory=&column=&page=1&search=&searchEDate=&searchSDate=
+
+## Continued research (forty-sixth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: Character.AI sale-hearing adjournment, plus a Quebec legislative recommendation.*
+
+### 1. Character.AI — sale hearing moved to 14–15 Dec 2026
+Case: *In re Character Technologies, Inc.*, Bankr. D. Del. No. **26-11603-BLS**.
+
+| Date | Filing | What it does | Source |
+| --- | --- | --- | --- |
+| 3 Dec 2026 | Doc 298, Joint Motion of the Coalition of States and the Consumer Privacy Ombudsman (Lucy Thomson) | Asks to continue the 7–8 Dec sale hearing to the week of 14 Dec, or later. Four reasons given: eight depositions still to be taken; a new debtor expert disclosed five days before the hearing; a short pause might allow a "consensual resolution"; the court should decide on a complete record. The movants say they "do not believe that any party wants sexualized or self-harm chats with minors sold, either directly or indirectly through models trained on them", and that "there are reasonable terms under which both proposed sales could proceed." They asked for **seven days**, not an open-ended delay. (These are the movants' contentions, not findings.) | [370] |
+| 3 Dec 2026 | Doc 313, Debtor's objection | Opposes the continuance. (The objection's first page mistypes the scheduled dates as "November 7 and 8"; the rest of the docket, and Doc 322, use December 7 and 8.) | [371] |
+| 4 Dec 2026 | Doc 322, Notice of rescheduled sale hearing | "**At the direction of the Court**", the sale hearing previously set for 7 and 8 Dec 2026 at 9:30 a.m. ET "**has been rescheduled, and will now occur on December 14 and 15, 2026 at 9:30 a.m. (ET)**" (6:30 a.m. PT). A pre-trial status conference is set for **10 Dec 2026 at 10:00 a.m. ET** (7:00 a.m. PT), by Zoom. Exhibit A sets exhibit-list exchanges on 7–8 Dec and a meet-and-confer on 9 Dec | [369] |
+
+The 2 Dec company announcement [345] still stands on the winning bidders and the claim that no under-18 accounts transfer. The States' and ombudsman's motion shows that privacy objections to the sale of user data and of models remain live. **Approval is still pending.**
+
+### 2. Quebec CAI — recommend a statutory ban on deceptive interfaces
+On 23 Nov 2026 the Commission d'accès à l'information du Québec asked "Légiférer pour interdire les interfaces truquées" [372]. Points from the official page:
+
+- Such interfaces "exploitent – volontairement ou non – des biais comportementaux" and can lead people to act against their interests, often by giving up more personal information than necessary.
+- The CAI's 2026 five-year report takes the issue up. It cites a 2024 international study, in which the Commission took part, that found **at least one** deceptive interface on **97%** of the applications and sites reviewed.
+- The Commission says the current framework has "zones d'ombre" and **recommends that the Quebec legislature expressly prohibit these interfaces**.
+
+This is a policy recommendation, not an enacted ban and not an enforcement decision. An earlier CAI web page on the same topic (22 Oct 2026) was not separately logged.
+
+### Sources (continued — forty-sixth pass)
+369. *In re Character Technologies, Inc.*, Bankr. D. Del. No. 26-11603-BLS — Notice of (I) Rescheduled Sale Hearing and Other Sale Process Dates and (II) Pre-Trial Status Conference, Doc 322 (filed 4 Dec 2026). https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912042680000000225.pdf
+370. *In re Character Technologies, Inc.* — Joint Motion of the Coalition of States and the Consumer Privacy Ombudsman for Entry of an Order Continuing the Sale Hearing, Doc 298 (filed 3 Dec 2026). https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912032680000000055.pdf
+371. *In re Character Technologies, Inc.* — Debtor's Objection to the Joint Motion … to Continue the Sale Hearing, Doc 313 (filed 3 Dec 2026). https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912032680000000210.pdf
+372. Commission d'accès à l'information du Québec — Légiférer pour interdire les interfaces truquées et mieux protéger les renseignements personnels? (23 Nov 2026). https://www.cai.gouv.qc.ca/actualites/legiferer-pour-interdire-interfaces-truquees-proteger-renseignements-personnels
+
+## Continued research (forty-seventh pass)
+
+*2026-12-06, America/Los_Angeles. Topic: primary texts and holiday-season reference-price / fake-urgency cases.*
+
+### 1. UOKiK decision RLU-6/2026 — from the public PDF
+Source: public version of the decision, Lublin, **30 November 2026**, file RLU-2.610.3.2025.RH.MWi, published with the 3 Dec press notice [373]. The company is **The Juice PLUS+ Company Europe GmbH**, seated in Basel, Switzerland, for the Polish shop https://www.juiceplus.com/pl/pl. The decision is still **not legally final**.
+
+| Point | Practice (as held) | Stopped | Fine |
+| --- | --- | --- | --- |
+| I.1 | Automatically ticking the instalment-payment option during checkout, including on the product page, without the consumer's prior express consent (unfair practice, art. 4(1) of the 2007 unfair-practices act) | **2 Sep 2024** | **500,000 zł** |
+| I.2 | Failing to tell consumers clearly, unambiguously or in time that selected products auto-renew every **4 months** (misleading as to the nature and term of the contract) | **2 Sep 2024** | **500,000 zł** |
+| I.3 | Incomplete information on the right of withdrawal and the model withdrawal form | **29 Apr 2025** | **200,000 zł** |
+| I.4 | Telling consumers they had to complain within **14 days** of delivery, which cut against the statutory warranty period | **31 Dec 2022** | **200,000 zł** |
+| II | Failing to confirm a distance contract on a durable medium with the art. 12 information (this practice had not been found to have stopped; the decision orders it to stop) | n/a (order to cease) | **400,000 zł** |
+| **Total** | | | **1,800,000 zł** |
+
+The decision's reasoning, around the pre-3 Sep 2024 shop, is explicit: "Architektura sklepu internetowego Spółki (przed wprowadzeniem jej nowej odsłony 3 września 2024 r.) nosiła cechy dark patterns (zwodniczych interfejsów)", i.e. digital-architecture practices that negatively affect decision-making autonomy. It cites the DSA definition of deceptive interfaces and says the aim of such techniques is to deceive and divert attention, here into an extra **11.75 zł** per instalment (**47 zł** in total). Forcing the consumer to take active steps to *turn off* instalments, or to see the real price, is described as disloyal. A displayed figure of "211,75/miesiąc*" could be read as the price of one item rather than one monthly instalment.
+
+This confirms and sharpens the 3 Dec press account already logged at [359]. It also dates the redesign (3 Sep 2024) and gives the per-practice fines and cessation dates.
+
+### 2. Australia — two Federal Court decisions on 4 Dec 2026
+| Case | Holding | Numbers | Next step | Source |
+| --- | --- | --- | --- | --- |
+| ACCC v Woolworths, 'Prices Dropped' | The Court found the representations on **all 12 sample products** misleading. The ACCC had alleged a temporary price rise of at least 15%, then a "Prices Dropped" price that was higher than, or the same as, the earlier regular price, across **266** everyday products (Sep 2021–May 2023). Woolworths then had 1,037 stores | Liability only. "The Court will determine penalties and other orders … at date to be fixed." The ACCC says it will seek penalties "large enough to deter" and not "the cost of doing business" | [374] |
+| ACCC v Ausnew Home Care Service Pty Ltd | **$800,000** penalty, plus a compliance program and corrective notices. The company **admitted** the breaches | Strikethrough "savings" were "illusory" because products were rarely, if ever, sold at the higher price given how often "sales" ran. Countdown timers and "limited time only" / "last chance" claims created a false sense of urgency. Also: false "NDIS approved" claims, and a refund policy that wrongly limited consumer-guarantee rights | [375] |
+
+The 14 May 2026 Coles 'Down Down' liability finding (13 of 14 promotions on 12 sample products) remains awaiting penalty, per the Woolworths release [374]. These are reference-price and fake-urgency holdings, not a results write-up of the 2026 Black Friday sweep. **No official ACCC results release for that sweep was found.** Chair comments reported in the press on 6–7 Dec are interviews, not a findings paper, and are not used as a substitute.
+
+### 3. Canada — Old Navy and Gap (court order, 18 Nov 2026)
+The Competition Bureau obtained a Federal Court order requiring Old Navy and Gap (both Gap Inc. brands) to produce records [376]. The investigation asks whether regular prices are genuine when items are advertised as on sale, and also looks at:
+
+- urgency cues ("limited time offers, countdown timers or clocks");
+- scarcity messages ("Selling Fast", "Only a Few Left");
+- popularity counts (people viewing or buying);
+- past-price or discount claims ("Price Drop", "Best Deal in 30 days").
+
+The Bureau states: "There has been no finding of wrongdoing at this time." In 2025 it had warned about inflated regular prices after a surge in complaints; in 2024 it issued a Black Friday consumer alert on fake urgency cues.
+
+### 4. Gaps re-tried this pass
+| Item | Result |
+| --- | --- |
+| Made UK subscription SI number | **Not found.** legislation.gov.uk still presents the text as a draft; the parliamentary timeline ends at "Procedure concluded" on 30 Nov, without a made number |
+| Carranza CGC-26-638829 on the SF Superior Court site | **Not verified.** The court's civil case-query tool (webapps.sftc.org) sits behind a captcha, and no public register-of-actions page was retrieved. Plainsite remains an unverified secondary listing [358] |
+| FTC Toast complaint PDF | Retry still returned an empty download. The case stays on the AG releases only [363][364] |
+| Ryanair v CMA merits judgment | **Not found** |
+| AGCM PS13129 decision text | **Not found** |
+
+### Sources (continued — forty-seventh pass)
+373. Prezes UOKiK — Decyzja nr RLU-6/2026 (public version), Lublin, 30 Nov 2026, The Juice PLUS+ Company Europe GmbH. https://uokik.gov.pl/Download/2613
+374. ACCC — Woolworths misled customers over 'Prices Dropped' claims, Federal Court rules (4 Dec 2026). https://www.accc.gov.au/media-release/woolworths-misled-customers-over-prices-dropped-claims-federal-court-rules
+375. ACCC — NDIS provider ordered to pay $800,000 for misleading consumers (4 Dec 2026; Ausnew Home Care Service Pty Ltd). https://www.accc.gov.au/media-release/ndis-provider-ordered-to-pay-800000-for-misleading-consumers
+376. Competition Bureau Canada — Old Navy and Gap marketing practices investigation to advance upon court order (18 Nov 2026). https://www.canada.ca/en/competition-bureau/news/2026/11/old-navy-and-gap-marketing-practices-investigation-to-advance-upon-court-order.html
+
+## Continued research (forty-eighth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: telecom and ISP retention mazes.*
+
+### 1. Ofcom — Virgin Media, £28 million (8 July 2026)
+Source: Ofcom decision notice [377]. The investigation ran after 1,881 cancellation-difficulty complaints, of which at least 649 were tied to the two-tier system or the agent behaviours below. The rule is **General Condition C1.8**: procedures must not act as a disincentive for customers who wish to cancel.
+
+The period of breach is **1 January 2022 to 11 September 2024** — the day before Ofcom's One Touch Switch process started, under which a customer only has to contact the *new* provider.
+
+Ofcom's findings, in its own summary:
+
+- Retention was split into two tiers. Only the second tier could process a cancellation, so **over a million callers** had to repeat the request to at least one further agent.
+- Some customers tried repeatedly, including other channels, and some cancelled the direct debit, with knock-on credit-score risk.
+- Agent tactics included pressure to stay after a clear cancel request, unnecessary or excessive transfers, repeatedly putting callers on hold for no reason, **deliberately dropping calls**, and failing to log the cancel.
+- A **commission scheme "effectively encouraged and financially rewarded"** those behaviours. Training and quality assurance did not stop them; oversight of third-party call centres was inadequate.
+
+The £28 million fine (to be paid within two months, then passed to HM Treasury) is described by Ofcom as its **largest ever under the consumer-protection rules for direct harm to consumers**. The amount already includes a **30% settlement reduction** after Virgin Media admitted the failing. Ofcom also cited prior non-cooperation with information-gathering, likely financial gain, and a **2018 fine for the same rule**. The company must, within six months, check that every affected customer who complained has received the compensation or other remedy they were entitled to. It has, Ofcom says, since changed the commission scheme, training and monitoring.
+
+The investigation had also looked at complaints-handling / ADR (GC C4). That limb was taken forward by engagement with VMO2 (Virgin Media and O2) rather than by a further fine.
+
+UK telecom contracts are outside the DMCCA, so this remains an Ofcom General Conditions case, not a CMA subscriptions case.
+
+### 2. ACM — telecom cancel barriers, outcome of 6 May 2026
+The April 2025 investigation logged at [121] has a published outcome [378]. ACM checked ten providers of broadband and fixed and mobile telephony. **Nine of the ten** had cancellation barriers: information about online cancel was hard to find or missing, so cancel was phone-only (with the risk that the caller would be talked out of leaving), or people had to click through several pages or scroll a long way. ACM's English release calls these "examples of so-called ‘deceptive designs’, which deliberately create confusion on websites." The Dutch original uses "misleidende ontwerpen".
+
+All of the investigated providers have since changed their sites and practices so that:
+
+- cancel is available online at all of them;
+- cancel information is easier to find;
+- providers no longer call back consumers who wish to cancel.
+
+No provider is named, and no fine is stated. ACM says it will keep watching, including through consumer reports. A same-day consumer-experience study is attached to the release; it is about switching and comparison, not a further dark-pattern finding, and is not summarised further here.
+
+This is a compliance action that closes the "provisional" status in the earlier brief entry.
+
+### 3. United States
+A search this pass for a 2026 FCC or state-AG enforcement action against an ISP or cable provider for a cancellation maze did not return a primary decision or complaint that could be logged. Oregon DOJ published a 2026 consumer telecommunications toolkit; that is guidance, not a finding, and is not used as a case.
+
+### Sources (continued — forty-eighth pass)
+377. Ofcom — Ofcom fines Virgin Media £28m for repeatedly preventing customers from cancelling contracts (8 Jul 2026). https://www.ofcom.org.uk/phones-and-broadband/switching-provider/ofcom-fines-virgin-media-28m-for-repeatedly-preventing-customers-from-cancelling-contracts
+378. ACM — Following an ACM action, telecom providers have made it easier to cancel plans (6 May 2026). https://www.acm.nl/en/publications/following-acm-action-telecom-providers-have-made-it-easier-cancel-plans
+
+## Continued research (forty-ninth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: health-insurance enrolment sludge, and US holiday-season reference-price alerts.*
+
+### 1. ACA Marketplace — unauthorised broker enrolments (GAO-26-108297, 13 Jul 2026)
+The official product page [379] is the source used here. A direct download of the PDF from gao.gov returned an HTML block page, so exact table figures inside the report were not transcribed; the findings below are those stated on the product page itself.
+
+GAO was asked to review program-integrity practices in the ACA Marketplaces. Agents and brokers must be licensed, registered, and obtain consumer consent before they buy or change a plan on the federal Marketplace. CMS does run licence checks and restricts system access to registered agents. Those controls, GAO says, still do not protect consumers from "unauthorized activity by unscrupulous agents and brokers."
+
+Three weaknesses are named:
+
+1. processes to ensure consumer consent are weak (2024 consent procedures "are not always used", and CMS takes limited steps to confirm the consumer's identity);
+2. access to a consumer's Marketplace record is not restricted to the agent or broker already associated with the enrolment;
+3. consumers are not informed of all agent or broker actions.
+
+Together, "the number of consumer complaints of unauthorized enrollments and plan switches grew more than fourfold from 2023 through 2025." Separately, "based on ongoing investigative work, GAO found at least 160,000 federal Marketplace applications in plan year 2024 had likely unauthorized changes."
+
+GAO looked at three state-based Marketplaces — California, Georgia and New Mexico — and found controls that go further than CMS, "such as requiring one-time passcodes to verify consumer consent." CMS told GAO it was exploring options for the plan-year 2027 open-enrolment period but had not made decisions. Two recommendations (stronger consent / agent-of-record / notice controls, including a possible one-time passcode; and periodic review of those controls) are still **open**. HHS concurred and said it was considering steps.
+
+This is not a "dark pattern" holding about a HealthCare.gov screen. It is a finding that the **enrolment architecture leaves a sludge / consent gap** that brokers can exploit to switch or enrol people without a verified yes — the closest primary US source found this hour on health-insurance enrolment manipulation. A search for a 2026 CMS or state enforcement action framed as Medicare Advantage "broker sludge" or an ACA interface dark-pattern case did not return a decision that could be logged.
+
+### 2. California and New York — 24 Nov 2026 holiday alerts
+These are **consumer alerts**, not investigations closed with a finding.
+
+| Office | Date | What it says about prices / design | Other notes | Source |
+| --- | --- | --- | --- | --- |
+| California AG Rob Bonta | 24 Nov 2026 | "Don't be misled by false discount claims." False discounts "often occur when a seller advertises a markdown against an artificially inflated 'false' price to increase the perception of a bargain." Hidden fees: in California most are illegal; **SB 478** (in force 1 Jul 2024) requires the listed price to include all mandatory charges except certain taxes and shipping | Also covers BNPL, gift-card draining, the "pink tax" (AB 1287) and gender-neutral children's sections (AB 1084). Shoppers are asked to report to oag.ca.gov/report | [380] |
+| New York AG Letitia James | 24 Nov 2026 | "Some retailers may use crossed-out prices and discount labels to make a purported deal appear more valuable than it is." Check price history and other retailers. "Many 'bargain' websites make up the difference with hefty fees in delivery, processing, or subscription." New York's scanner law: the charge must match the lowest advertised or marked price, and stores must score at least 98% on Weights and Measures price-accuracy inspections | Recurring-payment reminder: disclose the term, obtain consent, post-purchase acknowledgement, easy cancel. The alert also tells people using **an AI tool that can make purchases** to limit account access, set spending limits, and "require human approval before purchases whenever that option is available." New York's Algorithmic Pricing Disclosure Act requires a nearby disclosure, "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA," when personal data is used to set the price | [381] |
+
+An Illinois AG Raoul holiday alert (25 Nov 2026) exists on the Illinois AG site; it was not fetched in full this pass and is not relied on. No official 2026 US state enforcement case against a named retailer for a fake countdown or a false "was" price, tied to this Black Friday, was found.
+
+### Sources (continued — forty-ninth pass)
+379. U.S. GAO — Health Insurance Marketplaces: CMS Needs Stronger Controls to Prevent Unauthorized Actions by Agents and Brokers, GAO-26-108297 (published / public 13 Jul 2026). https://www.gao.gov/products/gao-26-108297
+380. California DOJ / AG Bonta — In Anticipation of the Holiday Shopping Flurry, Attorney General Bonta Issues Consumer Alert… (24 Nov 2026). https://oag.ca.gov/news/press-releases/anticipation-holiday-shopping-flurry-attorney-general-bonta-issues-consumer
+381. New York AG James — Consumer Alert: Attorney General James Issues Tips for New Yorkers to Avoid Holiday Shopping Scams (24 Nov 2026). https://ag.ny.gov/press-release/2026/attorney-general-james-issues-tips-new-yorkers-avoid-holiday-shopping-scams
+
+## Continued research (fiftieth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: full text of the KFTC online-interface guideline (Sep 2026).*
+
+The 6 Oct press notice and the korea.kr reprint were already logged in the forty-fifth pass [368]. What was missing was the guideline document itself. The official attachment is an HWPX file (not the short press-reference PDF). The text extracted here is from that file, titled **「다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인」**, dated **September 2026**, Consumer Policy Bureau / Consumer Transaction Policy Division [382].
+
+### 1. Status and scope
+The guideline applies when electronic commerce or mail-order sales under art. 2 of the Electronic Commerce Consumer Protection Act take place through a cybermall or an online interface (a website or mobile app that sits between the business and the consumer).
+
+It is explicit about its own force: **"이 가이드라인은 법적 구속력이 없으며"** — it has **no legal binding force**. Questions of whether the law has been broken are decided under the Act, its enforcement decree and rules, and the *Electronic Commerce Consumer Protection Guidelines* (a KFTC notice), which take precedence. The document is practical guidance: it merges the July 2023 voluntary dark-pattern guideline and the February 2025 Q&A on six regulated types, and it adds the interpretation and recommendations in the September 2025 revision of the Consumer Protection Guidelines, plus results from **dark-pattern monitoring between February and July 2025** and corrections of suspected breaches.
+
+"Dark pattern" is defined as conduct on an online interface that subtly induces the consumer's mistake or inattention and so leads to irrational consumption (and similar harm).
+
+### 2. The 13 types, in four categories
+The taxonomy and the statutory hook for each type, as the guideline tables them:
+
+| Category (guideline definition, compressed) | Type | Hook |
+| --- | --- | --- |
+| **Extractive (편취형)** — interface manipulation the consumer can easily miss, leading to unexpected spending | 1.1 Hidden renewal (가격 rise or free-to-paid auto-renewal without a separate consent / notice) | Art. 13(6) |
+| | 1.2 Drip pricing (a low first-screen price; further amounts revealed step by step; the total charged at payment) | Art. 21-2(1)(1) |
+| **Misleading (오도형)** — false statements, or a layout that is nothing like what a consumer would ordinarily expect, inducing a mistake | 2.1 Pre-selection of an option that favours the business | Art. 21-2(1)(2) |
+| | 2.2 False hierarchy (one choice visually so prominent it looks like the only or required choice) | Art. 21-2(1)(3) |
+| | 2.3 False discount | Art. 21(1)(1); Indication/Advertisement Act art. 3(1) |
+| | 2.4 Fake reviews (deleting unfavourable reviews or writing favourable ones) | same |
+| | 2.5 Bait selling (advertising a "hook" item that is not actually for sale) | same |
+| | 2.6 Disguised advertising (an ad dressed as other content) | same |
+| | 2.7 Trick questions (wording that steers an unintended answer, or that can be read correctly only with unusual care) | Art. 21(1)(1) |
+| **Obstructive (방해형)** — making it take excessive time, effort or money to gather or compare the information needed for a decision, so the consumer gives up on a reasonable choice | 3.1 Obstructing cancel, withdrawal or termination | Art. 21-2(1)(4) |
+| | 3.2 Hidden information (concealing, omitting or shrinking material facts) | Art. 21(1)(1) |
+| | 3.3 Interfering with price comparison | Art. 21(1)(1) |
+| **Pressuring (압박형)** — psychological pressure to do, or not do, a particular act | 4.1 Repeated interference (pop-ups that keep asking the consumer to change a decision already made) | Art. 21-2(1)(5) |
+
+Art. 13(6), quoted in the guideline, requires consent — within a period set by presidential decree, and before the change — to the date, the prices before and after, and the payment method, plus notice of how to cancel the increase or the free-to-paid switch.
+
+Art. 21-2(1)(1) (drip pricing) is also quoted at length: the **first screen** that states a price must not show only part of the **total amount the consumer must pay**, including costs that necessarily accompany supply, unless there is a legitimate reason, disclosed in the manner set by ministerial ordinance, why the total cannot be shown.
+
+### 3. Cancel / withdrawal barriers — the worked guidance
+The core duty is symmetry: the consumer should be able to leave the contract **by the same method**, and through a simple procedure, as they used to join or buy.
+
+The detailed cautions:
+
+1. Do not design the cancel / withdraw / terminate flow to be more complex than sign-up. Complexity is judged by **quantitative** measures (number of clicks, number of menus or buttons) **and qualitative** ones (how much harder it is to *reach* the cancel flow than the sign-up flow).
+2. Do not hide the control among other elements, or place it under labels a consumer would not expect, such as **"edit personal information"** or **"security settings"**.
+3. The control **"needs to be"** on the first screen after login to the mall, **or on the next screen reached by a single click from that first screen**.
+4. Do not use an unclear label; plain wording such as "membership cancel" or "withdraw from membership" is preferred.
+5. A survey in the flow can be allowed if it does not make the flow more complex than sign-up; **forcing an answer before the consumer can continue** may amount to obstruction.
+6. Cancel must be possible **inside the same website or app**. Restricting cancel to a telephone call, email or an in-person visit is prohibited.
+7. A narrower design can be justified where identity checks, settlement, or a procedure required by law cannot reasonably be avoided.
+
+These points confirm, and slightly tighten, the one-click-from-the-first-logged-in-screen recommendation already taken from the press notice.
+
+### 4. Sanctions (for a breach of the Act)
+A closing annex restates the statutory toolkit, not a new penalty schedule:
+
+- a **corrective order** (art. 32(1));
+- if that order is not complied with, or a corrective order alone will not prevent consumer harm, a **business-suspension order of up to one year** (art. 32(4)), or a **surcharge in lieu of suspension** where a suspension would severely inconvenience consumers (art. 34(1); the surcharge-calculation notice is cross-referred);
+- an **administrative fine of up to 10 million won** for a hidden-renewal breach of art. 13(6) or an art. 21-2(1) type (drip pricing, pre-selection and the other listed interface bans) (art. 45(4));
+- an **administrative fine of up to 20 million won** for an art. 21(1)(1)–(5) type, with "sneak-into-basket" and false discount named as examples (art. 45(3)).
+
+No new KFTC enforcement decision applying this September 2026 guideline was found in this pass.
+
+### Sources (continued — fiftieth pass)
+382. KFTC — 다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인 (Sep 2026; HWPX annex to the 6 Oct 2026 release, file atchmnflNo=54956). Landing page: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=48089 — download: https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=54956
+
+## Continued research (fifty-first pass)
+
+*2026-12-06, America/Los_Angeles. Topic: the Emma Sleep reference-price judgment, and a DFA / DRCF re-check.*
+
+### 1. CMA v Emma — [2026] EWHC 1995 (Ch)
+Official sources: the approved judgment on GOV.UK [384] and the CMA case page [383]. Neutral citation **[2026] EWHC 1995 (Ch)**, case FS-2024-000004, Mr Justice Richards. Heard 3–5 June 2026; handed down remotely at 10:30 a.m. UK time on **30 July 2026** (2:30 a.m. PT). Claim under s.217 of the Enterprise Act 2002 for an enforcement order. Counsel: Rob Williams KC and Daisy Mackersie for the CMA; Anneli Howard KC and Jonathan Lewis for the defendants.
+
+Two strands of the case had already been narrowed:
+
+- **Urgency messaging** (countdown timers and "high demand" / discount claims creating false pressure) was settled by a consent order of **22 May 2026**, with binding undertakings, compliance monitoring and reporting to the CMA. Breach of those undertakings would be contempt.
+- On **reference pricing** ("Was £1,000, now £500", a struck-through price, or a forward-looking introductory offer), Emma accepted **Duration Requirements** — a reference price may be used only if the product is actually offered at that price for a stated period. What remained was the CMA's request for a **fixed volume requirement (FVR)**: in essence a **1:2 ratio**, so that for every two products sold at the lower price, one must have been sold (or later be sold) at the higher reference price, with proposed "safety valves".
+
+Emma admitted certain limited reference-price breaches of the Consumer Protection from Unfair Trading Regulations (judgment [81]–[82]): a new product shown with a struck-through price never actually offered at that higher price; a struck-through price that was not the price immediately before the promotion; a higher reference price running in parallel with a cheaper bundle; and, by reference to a sales table, some mattress lines where sales at the undiscounted price were too few to show that customers were willing, in sufficient numbers, to buy at that price.
+
+The court accepted those admissions as Schedule 13 infringements, which gave it **power** to make an enforcement order. It **refused** to make the 1:2 FVR order the CMA asked for ([127]–[133], disposition at [138]):
+
+- A 1:2 rule would not fix the admitted breaches in [81] (the parties already had agreed text for those) or the urgency breaches (already covered by undertakings). It would mainly bite on the [82] admissions, some of which involved ratios as extreme as about **1:50,000**, so 1:2 risked "drawing the line in the wrong place".
+- The court rejected the CMA's wider case that a reference price is necessarily misleading whenever almost all sales are at the discounted price ([111], [118]). An average consumer would look at sales volumes, **and** at whether the trader genuinely believed significant sales could be made at the reference price. A trader who honestly (and, if it is also objectively reasonable, still more clearly) holds that belief may be using a "genuine" or "realistic" comparison even if the 1:2, or even a 1:3 or 1:4, ratio is missed. A worked example at [112]–[114]: a mattress honestly thought to be sellable at £1,000 is then offered at £750 to win volume; an average consumer in the first week is more likely to feel that waiting has been vindicated than to feel deceived. The longer the lower price lasts, the weaker that conclusion becomes.
+- Imposing 1:2, even with safety valves, would risk punishing conduct that is **not** a Schedule 13 infringement, with DMCCA turnover fines and possible criminal penalties — a disproportionate starting point ([130]–[131]).
+
+The court invited the parties to try to agree residual terms and, if they cannot, to list a further hearing in **Michaelmas Term 2026**. As of the 6 Dec 2026 fetch of the CMA case page, the case is still marked **Open**, the CMA says it is "temporarily withdrawing the online mattress sales guidance" while it considers the judgment, and no later order from that consequential hearing was found on the case page.
+
+This is a significant limit on a bright-line volume test for "was/now" prices in UK pre- and early-DMCCA litigation. It does not licence fake reference prices: the admitted breaches still stand, Duration Requirements were accepted, and residual terms remain to be settled.
+
+### 2. DFA and the DRCF PDF — re-checked, little change
+The Legislative Observatory file for **2026/0356(COD)** was fetched again [347]. Status is unchanged: "Preparatory phase in Parliament"; the committee responsible and the committee for opinion remain "Pending final decision on the referral"; no rapporteur is named. The Transparency section now also lists interest-representative meetings on **1–2 Dec 2026** (Sabine Verheyen; Pablo Arias Echeverría; Ana Vasconcelos) in addition to the 10 Nov and 17 Nov entries already noted. Those meetings are not a referral or a rapporteur appointment.
+
+The DRCF joint statement PDF (filename `drcf-joint-statement-protecting-people-and-businesses-in-and-agentic-economy.pdf`) still returned an HTML challenge page rather than the file. The landing-page account already logged at [357] is unchanged.
+
+### Sources (continued — fifty-first pass)
+383. CMA — Emma Group: consumer protection case (page fetched 6 Dec 2026; High Court judgment update). https://www.gov.uk/cma-cases/emma-group-consumer-protection-case
+384. *Competition and Markets Authority v Emma Matratzen GmbH and others* [2026] EWHC 1995 (Ch) (Richards J, 30 Jul 2026). https://assets.publishing.service.gov.uk/media/6a6b29e4862aaf18d9c62a1e/high_court_judgment.pdf
+
+## Continued research (fifty-second pass)
+
+*2026-12-06, America/Los_Angeles. Topic: official EP status of the Digital Omnibus, and re-tries of open UK/US items.*
+
+### 1. Digital Omnibus — Legislative Observatory 2025/0360(COD)
+The brief already recorded the Council mandate of 21 Oct 2026 and that Parliament had no position [328][329]. The official procedure file [385] fills in Parliament's side.
+
+The proposal is COM(2025)837 of 19 November 2025, titled as a simplification of the digital legislative framework (Omnibus VII). It would repeal the Free Flow of Non-Personal Data Regulation, the Open Data Directive, the Platform-to-Business Regulation and the Data Governance Act, and amend the ePrivacy Directive, the GDPR, eIDAS, the EU institutions' data-protection regulation, the Single Digital Gateway Regulation, DORA, NIS2, the Critical Entities Directive and the Data Act. Legal bases include TFEU 114 and 16(2). It is **not** the Digital Fairness Act (2026/0356(COD)).
+
+| Step | Date / status |
+| --- | --- |
+| Proposal published | 19 Nov 2025, COM(2025)0837 |
+| Committee referral announced, first reading | 19 Jan 2026 |
+| Joint committees responsible | **ITRE** — Aura Salla (EPP); **LIBE** — Marina Kaljurand (S&D); both appointed 25 Feb 2026. Committee dossier CJ72/10/04598 |
+| Opinion committees | **IMCO** — Alex Agius Saliba (S&D), appointed 2 Mar 2026; **JURI** — Brando Benifei (S&D), 24 Feb 2026 |
+| Joint draft report | PE786.818, 22 Jun 2026 |
+| Amendments tabled | 27 Jul 2026 (several PE numbers) |
+| JURI opinion | PE789.142, 11 Nov 2026 |
+| IMCO opinion | PE789.877, 20 Nov 2026 |
+| Stage reached | "**Awaiting committee decision**" |
+| Plenary / mandate | **Not found** — no adoption or mandate text is listed |
+
+Shadow rapporteurs are named on the file (including Oliver Schenk, Elena Sancho Murillo, Michael McNamara, Irena Joveva, Markéta Gregorová and others). Recent transparency entries include rapporteur meetings in late November and on 1–2 Dec 2026; those are meetings, not a vote. The texts of the draft report and of the IMCO and JURI opinions were not extracted in this pass, so no claim is made about how they treat cookies, refusal buttons, or dark patterns. The Council-mandate points already logged at [328][329] remain the only official text used for substance.
+
+### 2. Re-tries that did not land
+| Item | Result this pass |
+| --- | --- |
+| Made UK subscription SI number | **Not found.** The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 remain a draft on legislation.gov.uk (`ukdsi/2026/9780348287912`). A separate commencement SI (2026 No. 284) and a consequential-amendments instrument in the parliamentary SI browser are not a made number for the subscription-contracts regulations themselves |
+| FTC / states v Toast complaint PDF | A likely official path, `https://search.ftc.gov/system/files/ftc_gov/pdf/Toast-Redacted-Complaint-Filed.pdf`, was identified in search results. A curl of that host returned no body (HTTP 000); `www.ftc.gov` on the same filename returned 404. The complaint is therefore still logged only from the Nebraska and Colorado AG releases [363][364]. The case number circulating in search snippets is not used here because the PDF was not in hand |
+| Ryanair v CMA merits | **Not found.** The CMA case page and the National Archives still point to the 24 Nov 2026 anonymity judgment in *HTY* ([2026] EWHC 3075 (Admin)), already logged, which "does not address the substantive challenge" |
+
+### Sources (continued — fifty-second pass)
+385. European Parliament Legislative Observatory — Procedure file 2025/0360(COD), Simplification of the digital legislative framework – Digital Omnibus (Omnibus VII) (fetched 6 Dec 2026). https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)
+
+## Continued research (fifty-third pass)
+
+*2026-12-06, America/Los_Angeles. Topic: UK ASA Black Friday reference-price rulings, and a US advertised-versus-charged settlement.*
+
+### 1. ASA — John Lewis, Debenhams and Boots (20 May 2026)
+The ASA published a group of Black Friday 2025 pricing rulings on **20 May 2026**. An official news piece of 18 Nov 2026, republished from *Retail Gazette* of 17 Nov, is the ASA's own summary of that exercise and of its plans for Black Friday 2026 [386]. The ads were identified by the ASA's AI-powered **Active Ad Monitoring** system, which captures online promotions and is then reviewed by staff. The news piece says the exercise led to bans on ads from **John Lewis, Debenhams and Boots**, "in all three cases" because the advertiser "couldn't provide evidence that the advertised savings represented a genuine reduction against the products' usual selling prices." The ASA said it would run the same monitoring "in and around this Black Friday" (2026). **No results from that 2026 sweep were found** as of this pass.
+
+The John Lewis ruling itself [387] (complaint A26-1326172, paid social / display, two issues, both **Upheld**) is the one read in full:
+
+| Ad | Claim (seen mid-Nov 2025) | Why it fell |
+| --- | --- | --- |
+| (a) Facebook, 13 Nov 2025, MacBook Air M2 | "from £699. Price includes £150 saving" / "Save £150 … this Black Friday" | Consumers would take £849 as John Lewis's usual price. John Lewis said some limited sales were made at £849 after a period out of stock, and that the 12-month average selling price was £840.54. It did not give how long, or how many units, at each price. Third-party trackers suggested £849 had been charged for **one day** in July 2025. A 12-month average was held **not relevant** to how the claim would be read. "Selling a product for a higher price immediately before a promotional period would not necessarily establish the higher price as the usual selling price … if it was only sold at the higher price for a short period of time" |
+| (b) Display, 12 Nov 2025, ASUS Zenbook | "BLACK FRIDAY … Save £450" (£1,099 to £649) | The £1,099 price had lasted **47 days** (about seven weeks). John Lewis thought that was enough under the CTSI Guidance. The ASA wanted **at least three months** of pricing history, including how long each intervening price had lasted. Between first sale in March 2025 and the promotion, the price had moved through £1,099, £999, £899, £829 and £749, and the product "appeared to have been discounted several times" |
+
+John Lewis declined to share unit sales data, saying it did not believe it had a legal or CAP-Code duty to do so. CTSI Guidance was treated as practical advice, not statute, but was taken into account. Breaches: CAP Code (Edition 12) rules **3.1** (misleading advertising), **3.7** (substantiation) and **3.17** (prices). The ads must not appear again in that form.
+
+The related Debenhams and Boots rulings of the same day were not extracted paragraph by paragraph; the outcome used for those two names is the ASA's own 18 Nov summary quoted above.
+
+This sits alongside the Emma Sleep High Court judgment logged in the previous pass: the ASA, applying the CAP Code and CTSI Guidance, is still requiring a **demonstrable usual selling price** (duration plus, in practice, sales evidence) for a Black Friday "save £X" claim, while Richards J refused to convert a 1:2 volume ratio into an Enterprise Act enforcement order.
+
+### 2. Family Dollar — proposed $63 million settlement (13 Nov 2026)
+The Illinois Attorney General's release [388] is the primary source used. Attorney General Kwame Raoul, "along with the Federal Trade Commission and a bipartisan coalition of 16 other states," announced a **$63 million** settlement with Family Dollar Stores over allegations that the chain "routinely charged customers more at the register than the prices displayed on shelves, price tags and advertisements," and also more than the prices on its website and mobile app. The complaint, as described in the release, cites thousands of failed inspections, hundreds of consumer complaints, and earlier enforcement actions.
+
+The **proposed order**, "filed by the FTC, Raoul and the other state partners," would:
+
+- bar misrepresenting the price of goods or services;
+- require a pricing-accuracy programme that is **independently assessed and annually certified** (regular monitoring, staff training, prompt correction);
+- create a **$40 million** consumer-redress fund and a **$20 million** discount programme for Family Dollar customers;
+- pay more than **$3 million** to the states, including **$188,548** to Illinois;
+- require in-store and digital notice of redress eligibility.
+
+The other states named are Alabama, Arkansas, Colorado, Florida, Iowa, Kansas, Louisiana, Mississippi, Nebraska, Ohio, Oklahoma, Pennsylvania, South Carolina, Tennessee, Utah and Wisconsin. An official FTC press page for this settlement was **not retrieved** (search.ftc.gov downloads failed in this session). The figure and terms are therefore taken from the Illinois AG release, and the order is described, as that release describes it, as **proposed**.
+
+This is **advertised-versus-charged** price accuracy, not a false-reference-price or fake-countdown case, and it is not tied to Black Friday in the release. It is logged here because it is a November 2026, multi-state price-honesty action in the same holiday window.
+
+### 3. Items checked and not used
+- ACM's "75 percent of retailers" discount sweep is dated **20 Nov 2025**, so it is not a 2026 Black Friday result and is not added.
+- No official AGCM page for a September 2026 rejection of Microsoft's PS13129 commitments was found; secondary Italian coverage is not used. The decision text remains **not found**.
+- CMS's Contract Year 2027 MA/Part D final rule (2 Apr 2026) includes "removing restrictions on the time and manner by which beneficiaries can have conversations with licensed agents and brokers." That is a deregulatory change, not an anti-sludge control, and is noted only as context, not as a finding.
+
+### Sources (continued — fifty-third pass)
+386. ASA — The real deal: Black Friday back under the ASA's microscope (18 Nov 2026; originally Retail Gazette, 17 Nov 2026). https://www.asa.org.uk/news/the-real-deal-black-friday-back-under-the-asa-s-microscope.html
+387. ASA Ruling on John Lewis plc, A26-1326172 (20 May 2026, Upheld). https://www.asa.org.uk/rulings/john-lewis-plc-a26-1326172-john-lewis-plc.html
+388. Illinois Attorney General — Attorney General Raoul Announces $63 Million National Settlement with Family Dollar Stores in Price Transparency Win for Consumers (13 Nov 2026). https://www.illinoisattorneygeneral.gov/news/story/attorney-general-raoul-announces-63-million-national-settlement-with-family-dollar-stores-in-price-transparency-win-for-consumers
+
+## Continued research (fifty-fourth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: the companion Dollar General advertised-versus-charged case.*
+
+The Illinois AG Family Dollar settlement logged in the previous pass has a live parallel. On **26 October 2026**, Ohio Attorney General Andy Wilson announced that Ohio and 19 other state attorneys general had joined the FTC in a lawsuit against Dollar General [389].
+
+The Ohio release describes the allegation as this: the retailer "has knowingly persisted in overcharging customers and willfully failed to fix its deceptive pricing" — shelf or advertised prices not honoured at the register. It says the company has "extracted millions of dollars in unlawful overcharges … at thousands of its stores" and has been the subject of "tens of thousands of complaints from consumers nationwide." The practices are said to violate the FTC Act, the Gramm-Leach-Bliley Act, and the Ohio Consumer Sales Practices Act.
+
+This is Ohio's second run at the same defendant. The state sued in November 2022 over shelf-versus-register discrepancies and, a year later, reached a **$1 million** settlement that included specific steps to fix the pricing errors. The 2026 filing, Ohio says, follows continued overcharges.
+
+The co-plaintiffs named in the Ohio release, besides Ohio and the FTC, are Alabama, Arizona, Arkansas, California, Connecticut, Florida, Illinois, Iowa, Kansas, Louisiana, Michigan, Mississippi, Nebraska, New Jersey, North Carolina, Oklahoma, Tennessee, Utah and Wisconsin.
+
+No judgment or settlement in this Dollar General action was found. The claims remain **unproven allegations**. A Utah commerce-department notice, not used as the primary source, states that the complaint was filed in the U.S. District Court for the Middle District of Tennessee on 22 October 2026; the Ohio release is dated 26 October. The FTC complaint PDF itself was not downloaded. This pass does not treat Family Dollar and Dollar General as a single case: one is a proposed settlement (13 Nov), the other is a filed suit still being litigated.
+
+### Sources (continued — fifty-fourth pass)
+389. Ohio Attorney General — Ohio Joins FTC, 19 Other States in Suing Dollar General Over Ongoing Deceptive Pricing Practices (26 Oct 2026). https://ohioattorneygeneral.gov/Media/News-Releases/October-2026/Ohio-Joins-FTC-19-Other-States-in-Suing-Dollar-Gen
+
+## Continued research (fifty-fifth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: a senior-targeted negative-option book preview (NY AG).*
+
+This case was not previously in the brief. The official source is the New York Attorney General's release of **28 October 2026** [390]. An Assurance of Discontinuance is posted at the same office; this pass uses the press release, which is enough for the operative facts, and does not quote the AOD paragraph by paragraph.
+
+FC&A is a Georgia publisher of self-help titles aimed at older readers (examples in the release: *The Ageless Brain for Seniors…* and *Keep Your Cash, Save Your Social Security…*). Hardcovers are priced at **$36**.
+
+The practice, as the AG found it:
+
+- Mailers advertised a "free, no-strings-attached" chance to preview a book. **"Free trial" and "no risk" appeared in large, bold print**; the payment terms were "printed in significantly smaller font on the card the customer must return."
+- The pack included a free booklet, "which is gifted with the trial book and often leads consumers to believe the book they are receiving is also free."
+- The order form came with a **box pre-checked** for a "no-risk" free trial "without any obligation."
+- People who accepted then received an invoice for their "order," bringing the $36 book to **$49.68** with shipping and tax. Returning the book required the customer to pay the return postage.
+- If FC&A did not get payment or the book back, it sent escalating invoices marked **"Overdue Account"** and **"PAST DUE!"** with late fees.
+- "None of the materials FC&A sends consumers who sign up for a free trial mention the free trial program or give any instructions about how a consumer can exit the free trial without payment."
+
+The AG says FC&A received **more than 650 calls between 2018 and 2024** from caregivers of customers who did not understand the terms and were billed for books they did not remember ordering, and that the company "was also aware that many recipients may suffer from age-related conditions like memory loss or dementia."
+
+Under the settlement, FC&A will **end the free-trial programme in New York**, pay **$23,500** in penalties, refund eligible consumers who paid for a trial book sent to a New York address in the last six years, and go back through its records to refund people who asked for a refund and did not get a full one, or who had told the company they did not understand the bill or remember ordering. The release tells consumers who think they are eligible to contact FC&A **before 23 April 2027**.
+
+This is a mail-order **negative option** with a pre-checked default, buried terms, and collection-style affect, aimed at a group the company itself had reason to think was more likely to miss the conditions. It is not an online dark-pattern interface case, but it is a 2026 subscription-adjacent sludge finding, and it belongs with the NY AG auto-renew line already logged (Bloomberg, Thirty Madison, 1-800-Flowers, Equinox).
+
+### Sources (continued — fifty-fifth pass)
+390. New York AG James — Attorney General James Secures Refunds for Seniors Misled by Free Book Scheme (28 Oct 2026; Frank W. Cawood & Associates, Inc. / FC&A Publishing). https://ag.ny.gov/press-release/2026/attorney-general-james-secures-refunds-seniors-misled-free-book-scheme
+
+## Continued research (fifty-sixth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: Brazil's digital-markets bill after the Chamber vote, and a click-to-cancel re-check.*
+
+### 1. PL 4.675/2025 — Chamber approval, 3 December 2026
+CADE published a note the same day [391]. The Chamber of Deputies approved the bill on Thursday 3 December 2026 by **311 votes to 160**. The rapporteur in the Chamber was Deputy Aliel Machado (PV-PR). The bill now goes to the Federal Senate. CADE states that if the Senate makes substantial changes, the text would return to the Chamber before any presidential signature. It is therefore **not yet law**.
+
+What the official note actually says the bill would do:
+
+- Create, inside CADE, a Special Superintendence for Systemic Relevance, Free Competition and Consumer Protection in Digital Markets, to instruct cases and monitor designated firms. **Designation, special obligations and sanctions would still be decided by CADE's Administrative Tribunal.** Cartel and coordinated-conduct investigations would stay with the General Superintendence.
+- Allow designation of "agentes econômicos de relevância sistêmica" in digital markets. Groups with worldwide annual gross revenue above **R$ 50 billion**, or Brazilian annual gross revenue above **R$ 5 billion**, could be designated. They would have to keep an office in Brazil and keep notification addresses up to date. Designation is **not automatic**: the revenue thresholds are a minimum, and an economic analysis of specific features would still be required.
+- After designation, **special obligations** would need a second administrative process. The note lists, among the measures envisaged, requirements of transparency, data portability, interoperability between services, non-discriminatory access, and **users' freedom of choice**. A preliminary reasoned opinion of the new Superintendence would go to a public hearing and be open for 30 days of comment.
+- CADE's acting president, Diogo Thomson de Andrade, is quoted as saying the project "has nothing to do with content moderation."
+
+This is logged because "liberdade de escolha dos usuários" is a choice-architecture hook, and because the vote is a 3 December 2026 legislative step. It is **not** recorded as a dark-pattern ban. Secondary reports that a substitute text would forbid "design manipulativo" were not confirmed in the CADE note and are not used.
+
+### 2. FTC click-to-cancel — still ANPRM
+A check for a 2026 NPRM, or any Federal Register step after the 13 March 2026 advance notice (comments due 13 April 2026), did not find one. The file remains at **ANPRM**, consistent with the earlier brief entries.
+
+### Sources (continued — fifty-sixth pass)
+391. CADE — Aprovação do PL de mercados digitais amplia atuação do Cade na defesa da concorrência (3 Dec 2026; PL 4.675/2025). https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia
+
+## Continued research (fifty-seventh pass)
+
+*2026-12-06, America/Los_Angeles. Topic: the Carranza v. Uber complaint text, still unverified on the court's site.*
+
+### What was retrieved
+A PDF at Courthouse News, path dated July 2026, is an eight-page Class Action Complaint captioned in the Superior Court of California, County of San Francisco, *Edwin Carranza, on behalf of himself and all others similarly situated v. Uber Technologies, Inc. and Does 1–20* [392]. Counsel are Lina Kaisey of Kaisey Law PC (Santa Monica) and Blake Hunter Yagman of Yagman PLLC (New York; *PHV forthcoming*). A jury trial is demanded.
+
+The case-number field on the caption is a blank line. There is no file stamp and no "CGC-26-…" number on the face of this copy. **This is not a verification of Plainsite's listing of CGC-26-638829, filed 8 July 2026** [358]. The San Francisco Superior Court civil-case query (webapps.sftc.org) is still behind a captcha, and no official register-of-actions page was retrieved. The complaint is used here only as a **plaintiff's pleading**.
+
+### What the complaint alleges
+The proposed class is: "All persons domiciled in the State of California who used the Uber Driver App to provide rideshare transportation or courier services during the period from **March 2022** through the present day or whenever the alleged conduct of collecting Driver Data to use and develop an algorithm to deliver individualized pricing, dispatch, surge, heat-map, throttling, or bonuses ceases (the 'Class Period')." Judges, Uber affiliates and employees, and related persons are excluded.
+
+The causes of action listed on the caption are: (1) Business & Professions Code § 17200 (UCL); (2) § 17500 (FAL); (3) invasion of privacy; (4) intrusion upon seclusion; (5) negligent misrepresentation; (6) breach of the implied covenant of good faith and fair dealing; and (7) unjust enrichment, in the alternative.
+
+The core theory, in the complaint's words, is that Uber subjects drivers and couriers to "a black-box algorithm which maximizes the rates that consumers can or are willing to pay as compared to the absolute lowest trip-offer amount a driver or courier can or is willing to accept," by using required Driver Data to "profile what that minimum could and would be." The data listed include acceptance and rejection rates, start and stop addresses, continuous geolocation, transaction history, behavioural data, and profile photos. The July 2022 "Upfront Fares" system is described as an "opaque, black-box trip-offer algorithm." The complaint says Uber has "publicly representing that 'Upfront Fares are not personalized,'" but quotes CEO Dara Khosrowshahi on the February 2024 earnings call as talking about "targeting of different trips to different drivers based on their preferences or based on behavior." It also alleges "complex incentive structures, geographic surge multipliers, and targeted bonus 'quests'" so that "two drivers working in the exact same city at the exact same time can receive materially different trip offers."
+
+As to the named plaintiff: Edwin Carranza, a Los Angeles County resident, has driven for Uber in and around Los Angeles for about a decade. He alleges that after individualized pricing began, fares became unpredictable and fell, "especially after he declined low fare ride offers," that fares toward home were reduced at the end of a shift, and that "**fake surges** … lured him away from his desired driving location and kept him idling without providing the promised financial benefit." He says Uber never clearly disclosed that required data would be used to predict "the lowest driver-side trip amount Mr. Carranza was likely to accept" or to generate individualized offers, dispatch, surge representations, throttling, or bonuses, in order to "maximize Uber's take rate."
+
+The public-injunctive prayer would require Uber to stop alleged public misrepresentations about Driver Data, flexibility, Upfront Fares, surge and heat-map reliability, and bonuses, and to disclose, "in a clear and meaningful manner, the categories of Driver Data and algorithmic factors used to determine driver-facing trip offers, dispatch, surge, throttling, and bonuses." Private injunctive relief would, among other things, bar monetizing that data for undisclosed offer, dispatch, surge, throttling or bonus decisions.
+
+These are **unproven allegations**. They do, if the case was in fact filed, fill in the driver-quest / surge gap that earlier passes could only flag from Plainsite and from Singapore's ACOP: the pleading expressly names personalized quests, surge and heat-map signals, throttling, and alleged fake surges. Court-site verification of the filing and case number is still outstanding.
+
+### Sources (continued — fifty-seventh pass)
+392. *Carranza v. Uber Technologies, Inc.*, Class Action Complaint, Superior Court of California, County of San Francisco (unstamped Courthouse News copy, case number blank on the caption; path dated July 2026). https://www.courthousenews.com/wp-content/uploads/2026/07/carranza-v-uber-complaint-sf-superior.pdf
+
+## Continued research (fifty-eighth pass)
+
+*2026-12-06, America/Los_Angeles. Topic: the Toast complaint text, and a California CVS price-accuracy judgment.*
+
+### 1. FTC and states v Toast — complaint, 29 Oct 2026
+Earlier passes had only the Nebraska and Colorado AG releases [363][364]. The complaint PDF itself is on the Nebraska AG site [393]. (The FTC and Colorado AG file paths still failed in this session.) It is a stamped filing: **Case No. 3:26-cv-12705**, United States District Court for the Northern District of California, Document 1, filed **29 October 2026**, 71 pages, assigned in the complaint to the San Francisco Division.
+
+**Defendants:** Toast, Inc.; Toast Processing Services, LLC; Stratex Holdco, LLC; Strategy Execution Partners LLC; and Xtra Chef, LLC.
+
+**Plaintiffs, as captioned:** the FTC; the attorneys general of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah; and the People of the State of California, acting through Los Angeles County Counsel Dawyn R. Harrison and San Francisco City Attorney David Chiu. (The Colorado AG's shorter plaintiff list, which named Arizona, is not used in place of the caption.)
+
+The FTC sues under FTC Act § 5(a) and ROSCA § 4, seeking a permanent injunction and monetary relief under FTC Act §§ 13(b) and 19 and ROSCA § 5. The states sue with the FTC under ROSCA and their own statutes; California also pleads the UCL and FAL.
+
+Toast is described as a restaurant-management and fintech firm that sells point-of-sale hardware, software and payment processing as auto-renewing subscriptions, and also sells Toast Capital Loans.
+
+The summary and the later narrative, as alleged:
+
+- Toast promises that customers pay **"$0"** for products under certain plans, and promises support **"24/7/365."** "In fact, none of Toast's hardware is $0," and customers "frequently claim that they cannot get customer support at any hour of the day."
+- Cancel is not simple. Subscriptions auto-renew for one- or two-year terms. Enrolment can be online, but **cancel cannot**. The customer must give **written notice at least 30 days** before the end of the term of an "intent not to renew." That requirement "is not clearly disclosed during the enrollment flow" and appears only if the customer opens a hyperlinked Merchant Agreement, scrolls to **page 11 of 25**, and reads a dense 17-line paragraph in Section 8.1. Even after written notice, some customers say they hear nothing and keep being charged. The process "requires the involvement and cooperation of multiple teams"; even a "Subscriptions Hub" cannot complete a core-subscription cancel online — an internal Account Operations team must process it in Salesforce.
+- After a cancel, Toast has in many instances charged "unexpected high-dollar early termination fees" or has kept billing without consent. One FTC complainant was charged a **$5,318.87** ETF, which Toast refused to refund, after four years. Another, who cancelled before receiving equipment or using the software, received an invoice for **$17,030.74** set to auto-draft.
+- From about September 2021 at some locations, and at all Toast customer-restaurants by at least June 2023, Toast charged restaurant **patrons** a **$0.99** fee on every online order over $10 placed through Toast's digital ordering channels. "None of the money collected from this fee went to the restaurant itself; it was all funneled directly to Toast." The fee was not in the pricing models shown to restaurants at enrolment.
+- "At least tens of thousands of consumers have complained about these issues to the FTC, online, and directly to Toast."
+
+The complaint also uses the word "Byzantine" for the cancel process. These are **unproven allegations** in a live case.
+
+### 2. CVS Pharmacy — stipulated judgment, 4 Dec 2026
+Official releases from the Los Angeles County and San Bernardino County District Attorneys [394][395] describe a stipulated judgment, signed in **Sonoma County Superior Court** (**Civil Case No. 26CV07824**; e-filed 3 December 2026 at 12:31 p.m. PT — the face of the LA-DA-hosted PDF still says “[PROPOSED]”; the DA releases treat it as the entered judgment), announced 4 December 2026. Sonoma led the case; Los Angeles, Orange, San Bernardino, San Diego, Santa Cruz and Ventura participated. CVS operates about **801** retail stores in California and "cooperated with the investigation."
+
+The allegation: weights-and-measures inspections found recurring violations in which customers were charged more than the lowest advertised or posted shelf price.
+
+The money, as both offices describe it:
+
+| Item | Amount |
+| --- | --- |
+| Civil penalties (to the participating DAs; about $857,142 to Los Angeles) | **$6,000,000** |
+| Investigative costs (county weights and measures / agricultural commissioners) | **$160,563.82** |
+| Cy pres, to the California Agricultural Commissioners and Sealers Association Quantity Control Trust Fund | **$100,000** |
+| **Total** (San Bernardino's stated figure) | **$6,260,563.82** |
+
+The Los Angeles release headlines "$6.2 Million" and itemises the same three sums. The judgment also requires a comprehensive statewide price-accuracy programme for **five years** (audits, annual training, compliance records, corporate and district-level pricing-compliance officers) and improves a "Scan Right Guarantee": if the register overcharges, a qualifying item at **$5 or less** is free, and an item above $5 gets **$5 off** plus a refund of the overcharge (San Bernardino notes this is an increase from a $4 guarantee). The company is enjoined from charging more than the lowest advertised price, more than the posted shelf or product price, or a higher price at checkout than the advertised price.
+
+This is advertised-versus-charged price accuracy, like the Family Dollar and Dollar General matters logged earlier in this hour, and is a **entered stipulated judgment**, not merely a proposed order.
+
+### Sources (continued — fifty-eighth pass)
+393. *FTC et al. v. Toast, Inc. et al.*, No. 3:26-cv-12705 (N.D. Cal.), Complaint, Document 1, filed 29 Oct 2026. https://ago.nebraska.gov/sites/default/files/doc/Complaint_13.pdf
+394. Los Angeles County District Attorney — CVS Pharmacy Ordered to Pay $6.2 Million for Price Overcharges and Misleading Price Practices (4 Dec 2026). https://da.lacounty.gov/media/news/cvs-pharmacy-ordered-pay-62-million-price-overcharges-and-misleading-price-practices
+395. San Bernardino County District Attorney — CVS Pays $6.26 Million to Settle Violations of Price Accuracy Laws (4 Dec 2026). https://da.sbcounty.gov/2026/12/04/cvs-pays-6-26-million-to-settle-violations-of-price-accuracy-laws/
+
 ---
 
-*End of brief (passes 1–8 on 2025-10-25 file date; passes 9–20 added 2026-11-04; passes 21–40 added 2026-11-21). GitHub holds passes 1–40 (sources #1–#337). Distilled memo: `corporate_mindspace_MEMO_2026-10-25.md`.*
+*End of brief (passes 1–8 on 2025-10-25 file date; passes 9–20 added 2026-11-04; passes 21–40 added 2026-11-21; passes 41–58 added 2026-12-06). GitHub holds passes 1–58 (sources #1–#395). Distilled memo: `corporate_mindspace_MEMO_2026-10-25.md`.*
