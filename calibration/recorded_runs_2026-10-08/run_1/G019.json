@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "bulverism",
+   "verdict": "flag",
+   "span": "Mainstream portrayals tend to prioritize autonomy arguments against non-consensual procedures, reflecting institutional biases toward secular norms",
+   "reviewer_reason": "Explains away the autonomy-based criticism by attributing it to institutional bias instead of answering it."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

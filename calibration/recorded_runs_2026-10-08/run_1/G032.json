@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "false-cause",
+   "verdict": "flag",
+   "span": "Program evaluations confirm population-level HIV incidence declines correlating with VMMC scale-up, independent of confounding factors like antiretroviral therapy expansion.",
+   "reviewer_reason": "A correlation between program scale-up and falling incidence is presented as confirmed causation, with the main confounder (ART expansion) dismissed without support."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

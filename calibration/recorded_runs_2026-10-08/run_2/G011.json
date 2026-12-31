@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "double-standard",
+   "verdict": "flag",
+   "span": "Anti-circumcision claims often use observational data, contrasting RCT strength and highlighting the value of causal over correlative evidence.",
+   "reviewer_reason": "The same section discounts opposing claims for resting on observational data while its own infant UTI, penile cancer and STI benefits rest on observational meta-analyses, which it accepts."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

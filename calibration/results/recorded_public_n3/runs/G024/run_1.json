@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "84c3b64ca647f37d85cc9d7691794989daad5ac9204ff8f2f242d775d9ce5f5e",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "appeal-to-the-people",
+    "verdict": "flag",
+    "span": "These variations underscore a pattern where empirical risk assessments favor regulated access over bans, countering advocacy from sources like secular NGOs that amplify rare complications without proportional context.",
+    "reviewer_reason": "The fact that most European states allow the practice is treated as showing what the evidence on risk favours, when it only shows what lawmakers chose."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "appeal-to-the-people",
+   "verdict": "flag",
+   "span": "These variations underscore a pattern where empirical risk assessments favor regulated access over bans, countering advocacy from sources like secular NGOs that amplify rare complications without proportional context."
+  }
+ ]
+}

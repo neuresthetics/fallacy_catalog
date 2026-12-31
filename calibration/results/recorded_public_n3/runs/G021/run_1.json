@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "fcc4b0b348babbe8d4e31cb3cc0da0de4420a74f29392c89d2dade5217a4e713",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "bulverism",
+    "verdict": "flag",
+    "span": "reflecting broader academic tendencies to prioritize nurture amid ideological pressures against hereditarianism",
+    "reviewer_reason": "The article treats Montagu's race work as mistaken and explains it by ideological pressure in academia instead of showing the error."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "bulverism",
+   "verdict": "flag",
+   "span": "reflecting broader academic tendencies to prioritize nurture amid ideological pressures against hereditarianism"
+  }
+ ]
+}

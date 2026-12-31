@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "post-hoc",
+   "verdict": "possible issue",
+   "span": "In high-risk African settings, VMMC interventions have demonstrated epidemiological causality through time-series declines in incidence post-uptake, exceeding expectations from behavioral interventions alone",
+   "reviewer_reason": "Population-level causality is said to be 'demonstrated' by incidence falling after uptake, with no comparison against other interventions scaled up over the same period such as antiretroviral treatment."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

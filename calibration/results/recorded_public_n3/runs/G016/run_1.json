@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "1f294cf16bce70607d092ae4c3926efb94a52dd7681e9b8a0b19ec674ba8d75d",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "false-analogy",
+    "verdict": "flag",
+    "span": "Type I (clitoridectomy, affecting ~80% of cases in some regions) involves minimal tissue removal analogous to hoodectomy in cosmetic procedures",
+    "reviewer_reason": "Likens all Type I to cosmetic hood reduction, although the article's own definition of Type I includes partial or total removal of the clitoral glans, a relevant difference."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "false-analogy",
+   "verdict": "flag",
+   "span": "Type I (clitoridectomy, affecting ~80% of cases in some regions) involves minimal tissue removal analogous to hoodectomy in cosmetic procedures"
+  }
+ ]
+}

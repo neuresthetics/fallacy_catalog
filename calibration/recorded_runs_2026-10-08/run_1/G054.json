@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "inconsistency",
+   "verdict": "flag",
+   "span": "Empirical audits reveal that core ritual elements under qualified custodians exhibit fewer failures, with escalated risks tracing primarily to modern encroachments such as fee-based, unregulated schools rather than inherent procedural flaws.",
+   "reviewer_reason": "The article itself describes no anesthesia, shared unsterilized blades, deliberately induced dehydration and herbal dressings as standard traditional practice, yet here it treats risk as coming from modern encroachments rather than the procedure."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible issue",
+   "span": "Program evaluations confirm population-level HIV incidence declines correlating with VMMC scale-up, independent of confounding factors like antiretroviral therapy expansion.",
+   "reviewer_reason": "Incidence falling as circumcision scaled up, at the same time as treatment expanded, is a correlation, and the article simply asserts it is independent of confounders."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+}

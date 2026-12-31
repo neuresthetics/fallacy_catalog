@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 2,
+  "prompt_sha256": "b8872451acab8e07d3cf2f5f96d16e3c84f845ae1ea8092e0bde1f66734631cf",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cum-hoc",
+    "verdict": "possible issue",
+    "span": "Program evaluations confirm population-level HIV incidence declines correlating with VMMC scale-up, independent of confounding factors like antiretroviral therapy expansion.",
+    "reviewer_reason": "Population HIV declines that coincided with circumcision scale-up are presented as confirmed program effects, with the obvious rival cause (antiretroviral expansion) waved away by assertion rather than shown."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible_issue",
+   "span": "Program evaluations confirm population-level HIV incidence declines correlating with VMMC scale-up, independent of confounding factors like antiretroviral therapy expansion."
+  }
+ ]
+}

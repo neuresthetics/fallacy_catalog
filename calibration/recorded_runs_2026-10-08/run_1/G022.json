@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "circumstantial-ad-hominem",
+   "verdict": "flag",
+   "span": "These actions, from sources with apparent conflicts tied to advocacy rather than epidemiological expertise",
+   "reviewer_reason": "Critics' advocacy ties are offered as a reason to set their position aside, rather than answering their arguments on the merits."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

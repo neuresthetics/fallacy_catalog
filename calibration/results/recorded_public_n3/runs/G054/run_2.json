@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 2,
+  "prompt_sha256": "921bf4841377f5f2abccbf31ca81aa51bd052562b157fbd0c5194b3362665d4c",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "no-true-scotsman",
+    "verdict": "possible issue",
+    "span": "with escalated risks tracing primarily to modern encroachments such as fee-based, unregulated schools rather than inherent procedural flaws",
+    "reviewer_reason": "Harms are put down to departures from the 'real' rite, even though the article itself describes unsterilized shared blades and induced dehydration as traditional practice, so the counterexamples are defined away."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "no-true-scotsman",
+   "verdict": "possible_issue",
+   "span": "with escalated risks tracing primarily to modern encroachments such as fee-based, unregulated schools rather than inherent procedural flaws"
+  }
+ ]
+}

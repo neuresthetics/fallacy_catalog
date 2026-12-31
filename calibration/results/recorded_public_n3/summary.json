@@ -1,0 +1,14 @@
+{
+ "source": "recorded",
+ "n": 3,
+ "k": 2,
+ "block_k": 2,
+ "quarantine_k": 1,
+ "passages": 62,
+ "failed_runs": 0,
+ "screen": {
+  "block": 19,
+  "quarantine": 18,
+  "pass": 25
+ }
+}

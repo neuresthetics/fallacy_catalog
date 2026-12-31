@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "post-hoc",
+   "verdict": "flag",
+   "span": "In high-risk African settings, VMMC interventions have demonstrated epidemiological causality through time-series declines in incidence post-uptake, exceeding expectations from behavioral interventions alone",
+   "reviewer_reason": "Falling HIV incidence after circumcision programs began is said to demonstrate causation, but the only comparison offered is with behavioural interventions, and the antiretroviral treatment scale-up of the same years is not addressed."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

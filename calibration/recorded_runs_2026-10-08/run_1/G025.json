@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "straw-man",
+   "verdict": "flag",
+   "span": "This tension underscores a causal divide: UN absolutism assumes uniform harm across contexts",
+   "reviewer_reason": "The UN and WHO position, described earlier in the same article, sorts FGM into four types by extent; it holds all forms harmful but does not assume uniform harm, so the reply attacks a stronger view than the one held."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

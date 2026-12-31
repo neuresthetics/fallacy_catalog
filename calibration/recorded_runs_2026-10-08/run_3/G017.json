@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "base-rate-fallacy",
+   "verdict": "flag",
+   "span": "studies indicate 77% of adverse neonatal outcomes link to FGM-affected mothers",
+   "reviewer_reason": "With about 73% of women cut, roughly that share of any outcome would come from cut mothers anyway, so 77% is offered as evidence of elevated risk while ignoring the base rate."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+}

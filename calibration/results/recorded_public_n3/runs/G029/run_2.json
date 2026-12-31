@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 2,
+  "prompt_sha256": "f152d6862acc485511b807359cc0082371ff954e02a7a9f1ec93cdc64d7b46fa",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cherry-picking",
+    "verdict": "possible issue",
+    "span": "yet empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds",
+    "reviewer_reason": "Using the most severe type to justify the 'mutilation' label for all forms ignores the article's own description of Type Ia and Type IV pricking, which involve far less tissue loss, and the critique of labelling all forms that way goes unanswered."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cherry-picking",
+   "verdict": "possible_issue",
+   "span": "yet empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds"
+  }
+ ]
+}

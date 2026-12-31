@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "appeal-to-tradition",
+   "verdict": "flag",
+   "span": "yet empirical persistence underscores their adaptive fit within enduring Xhosa social fabrics",
+   "reviewer_reason": "Treats the practice's long persistence as enough to show its values are a good fit, answering the critique about gender hierarchy with no account of why they work."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

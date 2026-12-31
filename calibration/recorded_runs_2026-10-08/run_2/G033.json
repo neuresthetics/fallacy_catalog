@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible issue",
+   "span": "dropping from 453 between 2006 and 2011—amid widespread non-compliance—to 11 out of 10,794 initiates in the 2022 winter season, attributable to stricter licensing and health interventions",
+   "reviewer_reason": "A fall in deaths after the regulations is stated as caused by them, comparing a six-year total with a single season and ruling out no other explanation."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

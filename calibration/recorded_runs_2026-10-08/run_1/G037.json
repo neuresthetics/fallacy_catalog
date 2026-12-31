@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "begging-the-question",
+   "verdict": "flag",
+   "span": "This evidence prioritizes causal efficacy over deferred choice, as adult uptake failures undermine preventive efficacy.",
+   "reviewer_reason": "Calling adults' choice not to be circumcised a 'failure' already assumes the procedure should happen, which is the very point in dispute between infant and deferred decisions."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "false-cause",
+   "verdict": "flag",
+   "span": "Recent declines in younger cohorts underscore campaign impacts, with under-15 prevalence below 5% in Uganda and Rwanda due to community-led initiatives, religious leader involvement, and enforcement of anti-FGM laws",
+   "reviewer_reason": "The article has just said Uganda has been below 1% for over 30 years and Rwanda's rate is negligible, so low child prevalence there cannot show that recent campaigns caused a decline."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

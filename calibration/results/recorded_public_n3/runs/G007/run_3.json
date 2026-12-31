@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 3,
+  "prompt_sha256": "ac762f8f48a23e4c26f7de1b9c2d42b2308081bb91d099906f20d18f8391ce37",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "non-sequitur",
+    "verdict": "flag",
+    "span": "substantial proportions of women who have undergone the procedure express support for its continuation, indicating a lack of perceived personal detriment to well-being",
+    "reviewer_reason": "Support for continuing a practice the article itself ties to marriageability and social pressure does not show that women perceive no personal harm from it."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "non-sequitur",
+   "verdict": "flag",
+   "span": "substantial proportions of women who have undergone the procedure express support for its continuation, indicating a lack of perceived personal detriment to well-being"
+  }
+ ]
+}
