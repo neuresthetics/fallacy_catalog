@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "non-sequitur",
+   "verdict": "flag",
+   "span": "substantial proportions of women who have undergone the procedure express support for its continuation, indicating a lack of perceived personal detriment to well-being",
+   "reviewer_reason": "Support for continuing a social norm for one's daughters does not show the woman perceived no personal harm, since social pressure and marriageability motives, which the article itself describes, can explain support."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

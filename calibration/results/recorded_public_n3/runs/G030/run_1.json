@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "9c2be2d6f44472d60ab51c83ab9b36d77db512c8b557786404587b3034ec176c",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "false-cause",
+    "verdict": "flag",
+    "span": "These initiatives have correlated with prevalence declines among older birth cohorts, dropping from 56.3% in the 1959–1963 cohort to 25.5% in the 1994–1998 cohort per Demographic and Health Survey data, reflecting heightened awareness from policy campaigns.",
+    "reviewer_reason": "Most of those cohorts were cut, or not, as children long before the 2003 campaign day and the 2015–2025 policies, so the decline cannot be credited to these initiatives just because the two go together."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "false-cause",
+   "verdict": "flag",
+   "span": "These initiatives have correlated with prevalence declines among older birth cohorts, dropping from 56.3% in the 1959–1963 cohort to 25.5% in the 1994–1998 cohort per Demographic and Health Survey data, reflecting heightened awareness from policy campaigns."
+  }
+ ]
+}

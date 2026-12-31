@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "9761fb88af30a7baac22482ec4f59854e0fbd4de591e03bc57b2daa5113a45b5",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "double-standard",
+    "verdict": "flag",
+    "span": "Anti-circumcision claims often use observational data, contrasting RCT strength and highlighting the value of causal over correlative evidence.",
+    "reviewer_reason": "Opposing claims are marked down for resting on observational data, while the benefits in the table just above (the ~90% UTI reduction, which the article says comes from 'meta-analyses of observational studies') are counted at full weight."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "double-standard",
+   "verdict": "flag",
+   "span": "Anti-circumcision claims often use observational data, contrasting RCT strength and highlighting the value of causal over correlative evidence."
+  }
+ ]
+}

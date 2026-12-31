@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "1e5a04bda4f42f1efb4c230d74b037863af552cae95f88f69a67f7724e1d58db",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "non-sequitur",
+    "verdict": "flag",
+    "span": "demand remains negligible—less than 1% of circumcised men pursue non-therapeutic reversals—suggesting widespread acceptance rather than latent dissatisfaction",
+    "reviewer_reason": "Low uptake of restoration is read as acceptance even though the same sentence says restoration gives inconsistent results with possible complications, which on its own explains low demand; no more specific entry fits."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "non-sequitur",
+   "verdict": "flag",
+   "span": "demand remains negligible—less than 1% of circumcised men pursue non-therapeutic reversals—suggesting widespread acceptance rather than latent dissatisfaction"
+  }
+ ]
+}

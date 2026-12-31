@@ -1,0 +1,1335 @@
+{
+ "recorded_n3": {
+  "label": "recorded_n3",
+  "n_runs": 3,
+  "passages": 62,
+  "gold_makeup": {
+   "fallacy": 11,
+   "possible_issue": 24,
+   "clean": 27
+  },
+  "category_makeup": {
+   "fallacy": 11,
+   "lookalike": 38,
+   "clean": 13
+  },
+  "flag": {
+   "single_runs": [
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 10,
+     "fp": 29,
+     "fp_rate": 0.5686,
+     "recall": 0.9091,
+     "precision": 0.2564,
+     "fp_on_clean": 8,
+     "n_clean": 27,
+     "fp_on_possible_issue": 21,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 29,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G040",
+      "G041",
+      "G054",
+      "G056"
+     ],
+     "run": 1
+    },
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 3,
+     "fp": 5,
+     "fp_rate": 0.098,
+     "recall": 0.2727,
+     "precision": 0.375,
+     "fp_on_clean": 0,
+     "n_clean": 27,
+     "fp_on_possible_issue": 5,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 5,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G003",
+      "G007",
+      "G009",
+      "G011",
+      "G013",
+      "G016",
+      "G018",
+      "G026"
+     ],
+     "run": 2
+    },
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 9,
+     "fp": 18,
+     "fp_rate": 0.3529,
+     "recall": 0.8182,
+     "precision": 0.3333,
+     "fp_on_clean": 5,
+     "n_clean": 27,
+     "fp_on_possible_issue": 13,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 17,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G016",
+      "G017",
+      "G020",
+      "G024",
+      "G026",
+      "G027",
+      "G028",
+      "G030",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G039",
+      "G041",
+      "G054"
+     ],
+     "run": 3
+    }
+   ],
+   "single_mean_fp_rate": 0.3399,
+   "single_mean_recall": 0.6667,
+   "consensus": {
+    "entry_k1_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 32,
+     "fp_rate": 0.6275,
+     "recall": 1.0,
+     "precision": 0.2558,
+     "fp_on_clean": 11,
+     "n_clean": 27,
+     "fp_on_possible_issue": 21,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 31,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G054",
+      "G056"
+     ]
+    },
+    "entry_k2_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 7,
+     "fp": 12,
+     "fp_rate": 0.2353,
+     "recall": 0.6364,
+     "precision": 0.3684,
+     "fp_on_clean": 1,
+     "n_clean": 27,
+     "fp_on_possible_issue": 11,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 12,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G002",
+      "G003",
+      "G005",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G016",
+      "G017",
+      "G018",
+      "G020",
+      "G026",
+      "G027",
+      "G030",
+      "G034",
+      "G035",
+      "G054"
+     ]
+    },
+    "entry_k3_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 2,
+     "fp": 3,
+     "fp_rate": 0.0588,
+     "recall": 0.1818,
+     "precision": 0.4,
+     "fp_on_clean": 0,
+     "n_clean": 27,
+     "fp_on_possible_issue": 3,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 3,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G003",
+      "G007",
+      "G011",
+      "G013",
+      "G016"
+     ]
+    },
+    "passage_k1_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 32,
+     "fp_rate": 0.6275,
+     "recall": 1.0,
+     "precision": 0.2558,
+     "fp_on_clean": 11,
+     "n_clean": 27,
+     "fp_on_possible_issue": 21,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 31,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G054",
+      "G056"
+     ]
+    },
+    "passage_k2_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 9,
+     "fp": 16,
+     "fp_rate": 0.3137,
+     "recall": 0.8182,
+     "precision": 0.36,
+     "fp_on_clean": 2,
+     "n_clean": 27,
+     "fp_on_possible_issue": 14,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 16,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G002",
+      "G003",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G016",
+      "G017",
+      "G018",
+      "G020",
+      "G024",
+      "G026",
+      "G027",
+      "G028",
+      "G030",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G041",
+      "G054"
+     ]
+    },
+    "passage_k3_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 2,
+     "fp": 4,
+     "fp_rate": 0.0784,
+     "recall": 0.1818,
+     "precision": 0.3333,
+     "fp_on_clean": 0,
+     "n_clean": 27,
+     "fp_on_possible_issue": 4,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 4,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G003",
+      "G007",
+      "G011",
+      "G013",
+      "G016",
+      "G026"
+     ]
+    }
+   },
+   "recurrence": {
+    "flags_total": 74,
+    "recur_same_entry_in_another_run": 43,
+    "rate_same_entry": 0.5811,
+    "recur_any_entry_in_another_run": 56,
+    "rate_any_entry": 0.7568,
+    "same_entry_in_majority_of_other_runs": 43,
+    "rate_majority": 0.5811,
+    "by_entry": {
+     "appeal-to-the-people": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "appeal-to-tradition": {
+      "flags": 3,
+      "recur_same_entry": 2
+     },
+     "argument-from-ignorance": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "argument-from-silence": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "base-rate-fallacy": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "begging-the-question": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "bulverism": {
+      "flags": 4,
+      "recur_same_entry": 2
+     },
+     "cherry-picking": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "circumstantial-ad-hominem": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "cum-hoc": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "double-standard": {
+      "flags": 3,
+      "recur_same_entry": 3
+     },
+     "false-analogy": {
+      "flags": 8,
+      "recur_same_entry": 6
+     },
+     "false-cause": {
+      "flags": 7,
+      "recur_same_entry": 6
+     },
+     "hasty-generalization": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "inconsistency": {
+      "flags": 11,
+      "recur_same_entry": 6
+     },
+     "irrelevant-conclusion": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "non-sequitur": {
+      "flags": 14,
+      "recur_same_entry": 10
+     },
+     "nut-picking": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "over-extrapolation": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "post-hoc": {
+      "flags": 3,
+      "recur_same_entry": 2
+     },
+     "secundum-quid": {
+      "flags": 2,
+      "recur_same_entry": 0
+     },
+     "straw-man": {
+      "flags": 4,
+      "recur_same_entry": 0
+     }
+    }
+   },
+   "pairwise_recurrence": {
+    "run1->run2": {
+     "flags_in_first": 39,
+     "same_entry_in_second": 7,
+     "passage_flagged_in_second": 8,
+     "rate_same_entry": 0.1795,
+     "rate_passage": 0.2051
+    },
+    "run1->run3": {
+     "flags_in_first": 39,
+     "same_entry_in_second": 16,
+     "passage_flagged_in_second": 23,
+     "rate_same_entry": 0.4103,
+     "rate_passage": 0.5897
+    },
+    "run2->run1": {
+     "flags_in_first": 8,
+     "same_entry_in_second": 7,
+     "passage_flagged_in_second": 8,
+     "rate_same_entry": 0.875,
+     "rate_passage": 1.0
+    },
+    "run2->run3": {
+     "flags_in_first": 8,
+     "same_entry_in_second": 6,
+     "passage_flagged_in_second": 6,
+     "rate_same_entry": 0.75,
+     "rate_passage": 0.75
+    },
+    "run3->run1": {
+     "flags_in_first": 27,
+     "same_entry_in_second": 16,
+     "passage_flagged_in_second": 23,
+     "rate_same_entry": 0.5926,
+     "rate_passage": 0.8519
+    },
+    "run3->run2": {
+     "flags_in_first": 27,
+     "same_entry_in_second": 6,
+     "passage_flagged_in_second": 6,
+     "rate_same_entry": 0.2222,
+     "rate_passage": 0.2222
+    }
+   },
+   "by_category": {
+    "clean": {
+     "n": 13,
+     "single_flag_rate_mean": 0.0256,
+     "consensus_entry_k1": 1,
+     "consensus_entry_k2": 0,
+     "consensus_entry_k3": 0
+    },
+    "fallacy": {
+     "n": 11,
+     "single_flag_rate_mean": 0.6667,
+     "consensus_entry_k1": 11,
+     "consensus_entry_k2": 7,
+     "consensus_entry_k3": 2
+    },
+    "lookalike": {
+     "n": 38,
+     "single_flag_rate_mean": 0.4474,
+     "consensus_entry_k1": 31,
+     "consensus_entry_k2": 12,
+     "consensus_entry_k3": 3
+    }
+   },
+   "recall_by_gold_entry": {
+    "appeal-to-tradition": {
+     "n": 1,
+     "single_mean": 0.6667,
+     "k1": 1,
+     "k2": 1,
+     "k3": 0
+    },
+    "argument-from-silence": {
+     "n": 1,
+     "single_mean": 0.6667,
+     "k1": 1,
+     "k2": 0,
+     "k3": 0
+    },
+    "inconsistency": {
+     "n": 1,
+     "single_mean": 0.6667,
+     "k1": 1,
+     "k2": 1,
+     "k3": 0
+    },
+    "irrelevant-conclusion": {
+     "n": 1,
+     "single_mean": 0.6667,
+     "k1": 1,
+     "k2": 1,
+     "k3": 0
+    },
+    "non-sequitur": {
+     "n": 7,
+     "single_mean": 0.6667,
+     "k1": 7,
+     "k2": 4,
+     "k3": 2
+    }
+   },
+   "tp_entry_name_agreement": {
+    "same_entry": 18,
+    "tp_run_passage_pairs": 22
+   }
+  },
+  "any": {
+   "single_runs": [
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 10,
+     "fp": 29,
+     "fp_rate": 0.5686,
+     "recall": 0.9091,
+     "precision": 0.2564,
+     "fp_on_clean": 8,
+     "n_clean": 27,
+     "fp_on_possible_issue": 21,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 29,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G040",
+      "G041",
+      "G054",
+      "G056"
+     ],
+     "run": 1
+    },
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 9,
+     "fp": 27,
+     "fp_rate": 0.5294,
+     "recall": 0.8182,
+     "precision": 0.25,
+     "fp_on_clean": 8,
+     "n_clean": 27,
+     "fp_on_possible_issue": 19,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 26,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G016",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G054"
+     ],
+     "run": 2
+    },
+    {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 30,
+     "fp_rate": 0.5882,
+     "recall": 1.0,
+     "precision": 0.2683,
+     "fp_on_clean": 9,
+     "n_clean": 27,
+     "fp_on_possible_issue": 21,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 29,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G039",
+      "G040",
+      "G041",
+      "G053",
+      "G054",
+      "G055"
+     ],
+     "run": 3
+    }
+   ],
+   "single_mean_fp_rate": 0.5621,
+   "single_mean_recall": 0.9091,
+   "consensus": {
+    "entry_k1_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 34,
+     "fp_rate": 0.6667,
+     "recall": 1.0,
+     "precision": 0.2444,
+     "fp_on_clean": 11,
+     "n_clean": 27,
+     "fp_on_possible_issue": 23,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 33,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G053",
+      "G054",
+      "G055",
+      "G056"
+     ]
+    },
+    "entry_k2_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 26,
+     "fp_rate": 0.5098,
+     "recall": 1.0,
+     "precision": 0.2973,
+     "fp_on_clean": 8,
+     "n_clean": 27,
+     "fp_on_possible_issue": 18,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 25,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G054"
+     ]
+    },
+    "entry_k3_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 6,
+     "fp": 7,
+     "fp_rate": 0.1373,
+     "recall": 0.5455,
+     "precision": 0.4615,
+     "fp_on_clean": 0,
+     "n_clean": 27,
+     "fp_on_possible_issue": 7,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 7,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G005",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G016",
+      "G025",
+      "G040"
+     ]
+    },
+    "passage_k1_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 34,
+     "fp_rate": 0.6667,
+     "recall": 1.0,
+     "precision": 0.2444,
+     "fp_on_clean": 11,
+     "n_clean": 27,
+     "fp_on_possible_issue": 23,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 33,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G053",
+      "G054",
+      "G055",
+      "G056"
+     ]
+    },
+    "passage_k2_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 11,
+     "fp": 30,
+     "fp_rate": 0.5882,
+     "recall": 1.0,
+     "precision": 0.2683,
+     "fp_on_clean": 10,
+     "n_clean": 27,
+     "fp_on_possible_issue": 20,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 29,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010",
+      "G011",
+      "G012",
+      "G013",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020",
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G035",
+      "G036",
+      "G037",
+      "G038",
+      "G039",
+      "G040",
+      "G041",
+      "G054"
+     ]
+    },
+    "passage_k3_of_3": {
+     "n": 62,
+     "gold_fallacy": 11,
+     "gold_not_fallacy": 51,
+     "tp": 8,
+     "fp": 22,
+     "fp_rate": 0.4314,
+     "recall": 0.7273,
+     "precision": 0.2667,
+     "fp_on_clean": 4,
+     "n_clean": 27,
+     "fp_on_possible_issue": 18,
+     "n_possible_issue": 24,
+     "fp_on_lookalike": 22,
+     "n_lookalike": 38,
+     "flagged_ids": [
+      "G001",
+      "G002",
+      "G003",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G011",
+      "G012",
+      "G013",
+      "G016",
+      "G019",
+      "G020",
+      "G021",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G028",
+      "G029",
+      "G030",
+      "G031",
+      "G032",
+      "G033",
+      "G034",
+      "G036",
+      "G040",
+      "G041",
+      "G054"
+     ]
+    }
+   },
+   "recurrence": {
+    "flags_total": 116,
+    "recur_same_entry_in_another_run": 87,
+    "rate_same_entry": 0.75,
+    "recur_any_entry_in_another_run": 112,
+    "rate_any_entry": 0.9655,
+    "same_entry_in_majority_of_other_runs": 87,
+    "rate_majority": 0.75,
+    "by_entry": {
+     "appeal-to-motive": {
+      "flags": 3,
+      "recur_same_entry": 0
+     },
+     "appeal-to-the-people": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "appeal-to-tradition": {
+      "flags": 5,
+      "recur_same_entry": 5
+     },
+     "argument-from-ignorance": {
+      "flags": 3,
+      "recur_same_entry": 2
+     },
+     "argument-from-silence": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "base-rate-fallacy": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "begging-the-question": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "bulverism": {
+      "flags": 6,
+      "recur_same_entry": 6
+     },
+     "cherry-picking": {
+      "flags": 2,
+      "recur_same_entry": 0
+     },
+     "circumstantial-ad-hominem": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "cum-hoc": {
+      "flags": 10,
+      "recur_same_entry": 6
+     },
+     "double-standard": {
+      "flags": 3,
+      "recur_same_entry": 3
+     },
+     "ecological-fallacy": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "false-analogy": {
+      "flags": 9,
+      "recur_same_entry": 8
+     },
+     "false-cause": {
+      "flags": 7,
+      "recur_same_entry": 6
+     },
+     "guilt-by-association": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "hasty-generalization": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "inconsistency": {
+      "flags": 16,
+      "recur_same_entry": 13
+     },
+     "irrelevant-conclusion": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "no-true-scotsman": {
+      "flags": 1,
+      "recur_same_entry": 0
+     },
+     "non-sequitur": {
+      "flags": 20,
+      "recur_same_entry": 18
+     },
+     "nut-picking": {
+      "flags": 2,
+      "recur_same_entry": 2
+     },
+     "over-extrapolation": {
+      "flags": 2,
+      "recur_same_entry": 0
+     },
+     "post-hoc": {
+      "flags": 4,
+      "recur_same_entry": 3
+     },
+     "secundum-quid": {
+      "flags": 2,
+      "recur_same_entry": 0
+     },
+     "straw-man": {
+      "flags": 7,
+      "recur_same_entry": 5
+     }
+    }
+   },
+   "pairwise_recurrence": {
+    "run1->run2": {
+     "flags_in_first": 39,
+     "same_entry_in_second": 16,
+     "passage_flagged_in_second": 33,
+     "rate_same_entry": 0.4103,
+     "rate_passage": 0.8462
+    },
+    "run1->run3": {
+     "flags_in_first": 39,
+     "same_entry_in_second": 25,
+     "passage_flagged_in_second": 35,
+     "rate_same_entry": 0.641,
+     "rate_passage": 0.8974
+    },
+    "run2->run1": {
+     "flags_in_first": 36,
+     "same_entry_in_second": 16,
+     "passage_flagged_in_second": 33,
+     "rate_same_entry": 0.4444,
+     "rate_passage": 0.9167
+    },
+    "run2->run3": {
+     "flags_in_first": 36,
+     "same_entry_in_second": 22,
+     "passage_flagged_in_second": 33,
+     "rate_same_entry": 0.6111,
+     "rate_passage": 0.9167
+    },
+    "run3->run1": {
+     "flags_in_first": 41,
+     "same_entry_in_second": 25,
+     "passage_flagged_in_second": 35,
+     "rate_same_entry": 0.6098,
+     "rate_passage": 0.8537
+    },
+    "run3->run2": {
+     "flags_in_first": 41,
+     "same_entry_in_second": 22,
+     "passage_flagged_in_second": 33,
+     "rate_same_entry": 0.5366,
+     "rate_passage": 0.8049
+    }
+   },
+   "by_category": {
+    "clean": {
+     "n": 13,
+     "single_flag_rate_mean": 0.0513,
+     "consensus_entry_k1": 1,
+     "consensus_entry_k2": 1,
+     "consensus_entry_k3": 0
+    },
+    "fallacy": {
+     "n": 11,
+     "single_flag_rate_mean": 0.9091,
+     "consensus_entry_k1": 11,
+     "consensus_entry_k2": 11,
+     "consensus_entry_k3": 6
+    },
+    "lookalike": {
+     "n": 38,
+     "single_flag_rate_mean": 0.7368,
+     "consensus_entry_k1": 33,
+     "consensus_entry_k2": 25,
+     "consensus_entry_k3": 7
+    }
+   },
+   "recall_by_gold_entry": {
+    "appeal-to-tradition": {
+     "n": 1,
+     "single_mean": 1.0,
+     "k1": 1,
+     "k2": 1,
+     "k3": 1
+    },
+    "argument-from-silence": {
+     "n": 1,
+     "single_mean": 1.0,
+     "k1": 1,
+     "k2": 1,
+     "k3": 0
+    },
+    "inconsistency": {
+     "n": 1,
+     "single_mean": 1.0,
+     "k1": 1,
+     "k2": 1,
+     "k3": 1
+    },
+    "irrelevant-conclusion": {
+     "n": 1,
+     "single_mean": 0.6667,
+     "k1": 1,
+     "k2": 1,
+     "k3": 0
+    },
+    "non-sequitur": {
+     "n": 7,
+     "single_mean": 0.9048,
+     "k1": 7,
+     "k2": 7,
+     "k3": 4
+    }
+   },
+   "tp_entry_name_agreement": {
+    "same_entry": 25,
+    "tp_run_passage_pairs": 30
+   }
+  }
+ }
+}

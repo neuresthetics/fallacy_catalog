@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 3,
+  "prompt_sha256": "e5ea40b812dfbc2511ded273e7c8b56c9d046223a1406daa4612b442c28172ce",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cum-hoc",
+    "verdict": "possible issue",
+    "span": "Empirical patterns reveal stronger correlations between reduced FGM rates and socioeconomic factors such as higher maternal education and urban residence—where prevalence drops to 13% versus 24% in rural areas—than with targeted campaigns alone, underscoring education and modernization as primary causal drivers.",
+    "reviewer_reason": "A cross-sectional urban-rural and education gap is taken to show these are the primary causes, with no attempt to rule out confounders."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible_issue",
+   "span": "Empirical patterns reveal stronger correlations between reduced FGM rates and socioeconomic factors such as higher maternal education and urban residence—where prevalence drops to 13% versus 24% in rural areas—than with targeted campaigns alone, underscoring education and modernization as primary causal drivers."
+  }
+ ]
+}

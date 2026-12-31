@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "appeal-to-motive",
+   "verdict": "possible issue",
+   "span": "has faced critique for underemphasizing heritable population variances evident in later genomic studies, reflecting broader academic tendencies to prioritize nurture amid ideological pressures against hereditarianism",
+   "reviewer_reason": "The article's own voice explains the opposing scholarly position by 'ideological pressures' instead of only engaging its evidence; the motive is offered as part of why the view was held and wrong."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

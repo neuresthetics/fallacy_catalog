@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "no-true-scotsman",
+   "verdict": "possible issue",
+   "span": "with escalated risks tracing primarily to modern encroachments such as fee-based, unregulated schools rather than inherent procedural flaws",
+   "reviewer_reason": "Harms are put down to departures from the 'real' rite, even though the article itself describes unsterilized shared blades and induced dehydration as traditional practice, so the counterexamples are defined away."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

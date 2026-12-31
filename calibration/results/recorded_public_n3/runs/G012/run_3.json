@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 3,
+  "prompt_sha256": "3150275f3c9c19660f6db9ee062a578b3e5ed658c000dd60b0c74fdb2aa8425a",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "post-hoc",
+    "verdict": "flag",
+    "span": "In high-risk African settings, VMMC interventions have demonstrated epidemiological causality through time-series declines in incidence post-uptake, exceeding expectations from behavioral interventions alone",
+    "reviewer_reason": "HIV incidence falling after circumcision scale-up, while treatment and other prevention expanded too, does not by itself show the population decline was caused by circumcision."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "post-hoc",
+   "verdict": "flag",
+   "span": "In high-risk African settings, VMMC interventions have demonstrated epidemiological causality through time-series declines in incidence post-uptake, exceeding expectations from behavioral interventions alone"
+  }
+ ]
+}

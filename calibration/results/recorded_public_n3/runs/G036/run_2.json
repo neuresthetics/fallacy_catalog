@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 2,
+  "prompt_sha256": "fc63a0084ff1e5841634ccef98a4f7ff205b49b1a173aa83eb7d4aa04d4e9638",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cum-hoc",
+    "verdict": "possible issue",
+    "span": "with empirical data showing higher FGM rates in Muslim-majority areas (e.g., 91% in Somalia) versus Christian ones (e.g., 24% in Kenya's Christian highlands) due to doctrinal variances",
+    "reviewer_reason": "Two regional prevalence figures are presented as showing that doctrine causes the difference, with ethnicity, region and other factors left open, and the article itself says elsewhere that religion does not independently drive FGM."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible_issue",
+   "span": "with empirical data showing higher FGM rates in Muslim-majority areas (e.g., 91% in Somalia) versus Christian ones (e.g., 24% in Kenya's Christian highlands) due to doctrinal variances"
+  }
+ ]
+}

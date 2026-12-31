@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 2,
+  "prompt_sha256": "742e2570e8d3e1954eb1150271e149086d707ea64abc4ddb6bfe5f749ef41cf1",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cum-hoc",
+    "verdict": "possible issue",
+    "span": "Recent declines in younger cohorts underscore campaign impacts, with under-15 prevalence below 5% in Uganda and Rwanda due to community-led initiatives",
+    "reviewer_reason": "Low rates in Uganda and Rwanda are credited to campaigns, but the article itself says Uganda's rate has been below 1% for over 30 years and Rwanda's is negligible, so low prevalence there is not evidence that the campaigns worked."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cum-hoc",
+   "verdict": "possible_issue",
+   "span": "Recent declines in younger cohorts underscore campaign impacts, with under-15 prevalence below 5% in Uganda and Rwanda due to community-led initiatives"
+  }
+ ]
+}

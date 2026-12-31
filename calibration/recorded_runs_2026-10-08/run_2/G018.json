@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "nut-picking",
+   "verdict": "flag",
+   "span": "In 2012, intactivists coordinated negative Amazon reviews to demote a book synthesizing evidence for circumcision's role in HIV control, illustrating ideological efforts to suppress data-driven discourse over scientific merit.",
+   "reviewer_reason": "A single episode of review-bombing by some activists is used to characterise the opposing side as a whole as ideologically suppressing evidence, in a section judging the merits of their arguments."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer2_flags.csv"
+}

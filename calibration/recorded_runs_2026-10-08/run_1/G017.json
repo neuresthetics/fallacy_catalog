@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "base-rate-fallacy",
+   "verdict": "flag",
+   "span": "studies indicate 77% of adverse neonatal outcomes link to FGM-affected mothers",
+   "reviewer_reason": "About 73% of Gambian women have undergone FGM, as the same article reports, so a 77% share of adverse outcomes among their babies says little on its own, yet it is offered as evidence of elevated risk."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+}

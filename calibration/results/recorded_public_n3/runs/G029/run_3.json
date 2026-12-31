@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 3,
+  "prompt_sha256": "f152d6862acc485511b807359cc0082371ff954e02a7a9f1ec93cdc64d7b46fa",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "hasty-generalization",
+    "verdict": "possible issue",
+    "span": "empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds",
+    "reviewer_reason": "Tissue-loss figures from the most severe type are used to justify one label for all FGM forms, including minor Type I and IV procedures."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "hasty-generalization",
+   "verdict": "possible_issue",
+   "span": "empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds"
+  }
+ ]
+}

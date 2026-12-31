@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "69ac293263a07e126b85ed786283946f8d5ffc918a9e0b0a413588f100dc3725",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "cherry-picking",
+    "verdict": "flag",
+    "span": "Implementation has yielded measurable safety improvements, with reported deaths in the Eastern Cape dropping from 453 between 2006 and 2011—amid widespread non-compliance—to 11 out of 10,794 initiates in the 2022 winter season, attributable to stricter licensing and health interventions.",
+    "reviewer_reason": "Sets a six-year death total against one favourable season and credits the drop to licensing, while the article also reports 39 deaths by August 2025 and around 60 a year recently."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "cherry-picking",
+   "verdict": "flag",
+   "span": "Implementation has yielded measurable safety improvements, with reported deaths in the Eastern Cape dropping from 453 between 2006 and 2011—amid widespread non-compliance—to 11 out of 10,794 initiates in the 2022 winter season, attributable to stricter licensing and health interventions."
+  }
+ ]
+}

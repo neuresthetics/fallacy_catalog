@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "entry_id": "appeal-to-tradition",
+   "verdict": "flag",
+   "span": "historical continuity in experienced communal hands suggests adaptive safety mechanisms, such as herbal antiseptics, enabling generational persistence",
+   "reviewer_reason": "The fact that a rite persisted for generations is taken as evidence that it is safe, despite the acknowledged elevated risks."
+  }
+ ],
+ "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/reviewer3_flags.csv"
+}

@@ -1,0 +1,26 @@
+{
+ "log": {
+  "run": 1,
+  "prompt_sha256": "f152d6862acc485511b807359cc0082371ff954e02a7a9f1ec93cdc64d7b46fa",
+  "ok": true,
+  "kind": "verdict_record"
+ },
+ "record": {
+  "findings": [
+   {
+    "entry_id": "hasty-generalization",
+    "verdict": "flag",
+    "span": "yet empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds",
+    "reviewer_reason": "The objection concerns labelling all forms of FGM, including pricking and hood removal, but the reply backs a blanket distinction with figures from the most extensive type only."
+   }
+  ],
+  "recorded_from": "/workspace/gta_repo/topics/circumcision/runs/2026-10-08_fallacy_catalog/flags.csv"
+ },
+ "findings": [
+  {
+   "entry_id": "hasty-generalization",
+   "verdict": "flag",
+   "span": "yet empirical comparisons reveal FGM's greater tissue loss (up to 80% in Type III) and zero net health gains, justifying the terminological distinction on harm-based grounds"
+  }
+ ]
+}
